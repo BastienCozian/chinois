@@ -224,8 +224,7 @@ const PAQUET = {
    "mots": [
     "mang",
     "wang-oublier",
-    "pa",
-    "gongxi"
+    "pa"
    ]
   },
   {
@@ -233,9 +232,8 @@ const PAQUET = {
    "titre": "Leçon 6 · Votre nom, s'il vous plaît",
    "mots": [
     "nin",
-    "gui",
     "xing",
-    "guixing",
+    "ninguixing",
     "jiao",
     "shenme",
     "mingzi",
@@ -1681,18 +1679,6 @@ const PAQUET = {
    "remarque": "我怕老虎 « j'ai peur des tigres ».",
    "liste": "l6b"
   },
-  "gongxi": {
-   "hz": "恭喜",
-   "py": [
-    "gong1",
-    "xi3"
-   ],
-   "sens": "félicitations ; féliciter",
-   "son": false,
-   "remarque": "恭喜！« Félicitations ! » Le cœur de 恭 prend la forme ⺗.",
-   "liste": "l6b",
-   "motAMot": "« respectueusement » + « joie » : féliciter."
-  },
   "nin": {
    "hz": "您",
    "py": [
@@ -1701,16 +1687,6 @@ const PAQUET = {
    "sens": "vous (de politesse)",
    "son": true,
    "remarque": "Une seule personne, avec respect. Pour « vous » à plusieurs : 你们.",
-   "liste": "l6c"
-  },
-  "gui": {
-   "hz": "贵",
-   "py": [
-    "gui4"
-   ],
-   "sens": "cher ; honorable",
-   "son": true,
-   "remarque": "太贵了 « trop cher ». Dans 您贵姓, il honore l'autre.",
    "liste": "l6c"
   },
   "xing": {
@@ -1723,17 +1699,18 @@ const PAQUET = {
    "remarque": "我姓张 « mon nom de famille est Zhang ».",
    "liste": "l6c"
   },
-  "guixing": {
-   "hz": "贵姓",
+  "ninguixing": {
+   "hz": "您贵姓",
    "py": [
+    "nin2",
     "gui4",
     "xing4"
    ],
-   "sens": "votre nom de famille (poli)",
+   "sens": "Quel est votre nom de famille ? (poli)",
    "son": false,
-   "remarque": "您贵姓？— 我姓张。Jamais 贵 dans la réponse : on n'honore pas son propre nom.",
+   "remarque": "Une formule, à apprendre d'un bloc : c'est ainsi qu'on l'emploie. 您贵姓？— 我姓张。Jamais 贵 dans la réponse : on n'honore pas son propre nom.",
    "liste": "l6c",
-   "motAMot": "« honorable » + « nom de famille »."
+   "motAMot": "« vous » (de respect) + « honorable » + « nom de famille » : votre honorable nom ?"
   },
   "jiao": {
    "hz": "叫",
@@ -1917,7 +1894,7 @@ const PAQUET = {
   "们": {
    "hex": "4EEC",
    "indice": {
-    "origine": "亻 personne (le sens) + 门 mén (le son). La porte n'a rien à voir avec le sens.",
+    "origine": "亻 personne (le sens) + 门 mén « porte » (le son). La porte n'a rien à voir avec le sens.",
     "astuce": ""
    },
    "cle": "亻",
@@ -1942,8 +1919,8 @@ const PAQUET = {
   "晚": {
    "hex": "665A",
    "indice": {
-    "origine": "日 soleil (le sens : un moment du jour) + 免 miǎn (le son, approché).",
-    "astuce": "免 veut dire « éviter » : le soleil nous évite, c'est le soir."
+    "origine": "日 soleil (le sens : un moment du jour) + 免 miǎn « éviter » (le son, approché).",
+    "astuce": "Le soleil nous évite : c'est le soir."
    },
    "cle": "日",
    "parties": [
@@ -2066,7 +2043,7 @@ const PAQUET = {
   "始": {
    "hex": "59CB",
    "indice": {
-    "origine": "女 femme (le sens) + 台 (le son, qui ne s'entend plus guère).",
+    "origine": "女 femme (le sens) + 台 « estrade » (le son, qui ne s'entend plus guère).",
     "astuce": "Tout commence par une femme : la naissance."
    },
    "cle": "女",
@@ -2088,8 +2065,8 @@ const PAQUET = {
   "谢": {
    "hex": "8C22",
    "indice": {
-    "origine": "讠 parole (le sens) + 射 shè (le son, proche).",
-    "astuce": "射 veut dire « tirer à l'arc » : une parole décochée vers l'autre."
+    "origine": "讠 parole (le sens) + 射 shè « tirer à l'arc » (le son, proche).",
+    "astuce": "Une parole décochée vers l'autre."
    },
    "cle": "讠",
    "parties": [
@@ -2110,7 +2087,7 @@ const PAQUET = {
   "有": {
    "hex": "6709",
    "indice": {
-    "origine": "又 main (le son, à l'origine) + 月, ici la chair 肉 et non la lune.",
+    "origine": "又 « main » (le son, à l'origine) + 月, ici la chair 肉 et non la lune.",
     "astuce": "L'image traditionnelle, que les plus anciennes écritures ne confirment pas : une main qui tient de la viande, « j'ai »."
    },
    "cle": "月",
@@ -2122,7 +2099,7 @@ const PAQUET = {
   "问": {
    "hex": "95EE",
    "indice": {
-    "origine": "口 bouche (le sens) + 门 mén (le son, éloigné).",
+    "origine": "口 bouche (le sens) + 门 mén « porte » (le son, éloigné).",
     "astuce": "Une bouche à la porte : quelqu'un pose une question."
    },
    "cle": "门",
@@ -2144,7 +2121,7 @@ const PAQUET = {
   "题": {
    "hex": "9898",
    "indice": {
-    "origine": "页 tête (le sens : le mot désignait d'abord le front) + 是 shì (le son). Du front, ce qui vient en tête : le titre, le sujet.",
+    "origine": "页 tête (le sens : le mot désignait d'abord le front) + 是 shì « être » (le son). Du front, ce qui vient en tête : le titre, le sujet.",
     "astuce": ""
    },
    "cle": "页",
@@ -2169,7 +2146,7 @@ const PAQUET = {
   "吗": {
    "hex": "5417",
    "indice": {
-    "origine": "口 bouche (le sens : un mot de la voix) + 马 mǎ (le son). Le cheval n'a rien à voir.",
+    "origine": "口 bouche (le sens : un mot de la voix) + 马 mǎ « cheval » (le son). Le cheval n'a rien à voir.",
     "astuce": ""
    },
    "cle": "口",
@@ -2238,8 +2215,8 @@ const PAQUET = {
   "课": {
    "hex": "8BFE",
    "indice": {
-    "origine": "讠 parole (le sens) + 果 guǒ (le son, approché).",
-    "astuce": "果 veut dire « fruit » : le cours, fruit de la parole."
+    "origine": "讠 parole (le sens) + 果 guǒ « fruit » (le son, approché).",
+    "astuce": "Le cours, fruit de la parole."
    },
    "cle": "讠",
    "parties": [
@@ -2401,7 +2378,7 @@ const PAQUET = {
   "跑": {
    "hex": "8DD1",
    "indice": {
-    "origine": "足 pied (le sens) + 包 bāo (le son, proche).",
+    "origine": "足 pied (le sens) + 包 bāo « envelopper » (le son, proche).",
     "astuce": ""
    },
    "cle": "足",
@@ -2441,7 +2418,7 @@ const PAQUET = {
     [
      "寸",
      "cùn",
-     "pouce, main"
+     "main (un trait marque le bras) ; seul : pouce, la mesure"
     ]
    ],
    "semantique": "",
@@ -2453,7 +2430,7 @@ const PAQUET = {
   "快": {
    "hex": "5FEB",
    "indice": {
-    "origine": "忄 cœur (le sens : le caractère veut aussi dire « content ») + 夬 guài (le son, proche).",
+    "origine": "忄 cœur (le sens : le caractère veut aussi dire « content ») + 夬 guài « trancher » (le son, proche).",
     "astuce": "Quand on se dépêche, le cœur bat vite."
    },
    "cle": "忄",
@@ -2571,7 +2548,7 @@ const PAQUET = {
   "奇": {
    "hex": "5947",
    "indice": {
-    "origine": "大 grand (le sens) + 可 kě (le son, ancien).",
+    "origine": "大 grand (le sens) + 可 kě « pouvoir » (le son, ancien).",
     "astuce": ""
    },
    "cle": "大",
@@ -2593,7 +2570,7 @@ const PAQUET = {
   "怪": {
    "hex": "602A",
    "indice": {
-    "origine": "忄 cœur (le sens) + 圣 (le son, ancien). Ici, sans rapport avec 圣 shèng « saint » d'aujourd'hui.",
+    "origine": "忄 cœur (le sens) + 圣 kū « creuser » (le son, ancien) : un autre mot que 圣 shèng « saint » d'aujourd'hui.",
     "astuce": "Le cœur qui s'inquiète de ce qui est bizarre."
    },
    "cle": "忄",
@@ -2606,7 +2583,7 @@ const PAQUET = {
     [
      "圣",
      "shèng",
-     "(ici, forme simplifiée)"
+     "creuser (kū) ; ici pour le son, sans rapport avec 圣 shèng « saint »"
     ]
    ],
    "semantique": "",
@@ -2862,7 +2839,7 @@ const PAQUET = {
   "想": {
    "hex": "60F3",
    "indice": {
-    "origine": "心 cœur, l'esprit (le sens) + 相 xiāng (le son) : penser.",
+    "origine": "心 cœur, l'esprit (le sens) + 相 xiāng « l'un l'autre ; observer » (le son) : penser.",
     "astuce": ""
    },
    "cle": "心",
@@ -2884,7 +2861,7 @@ const PAQUET = {
   "成": {
    "hex": "6210",
    "indice": {
-    "origine": "戊, une arme (le sens) + 丁 dīng (le son). Le petit 口 qu'on croit voir n'en est pas un, ni 千 « mille ». Sens : « achever, accomplir », d'où « devenir ».",
+    "origine": "戊, une arme (le sens) + 丁 dīng « clou » (le son). Le petit 口 qu'on croit voir n'en est pas un, ni 千 « mille ». Sens : « achever, accomplir », d'où « devenir ».",
     "astuce": ""
    },
    "cle": "戈",
@@ -2906,7 +2883,7 @@ const PAQUET = {
   "都": {
    "hex": "90FD",
    "indice": {
-    "origine": "阝 à droite, la ville 邑 (le sens) + 者 (le son, ancien). D'abord « grande ville, capitale ».",
+    "origine": "阝 à droite, la ville 邑 (le sens) + 者 « celui qui » (le son, ancien). D'abord « grande ville, capitale ».",
     "astuce": ""
    },
    "cle": "阝",
@@ -2950,7 +2927,7 @@ const PAQUET = {
   "安": {
    "hex": "5B89",
    "indice": {
-    "origine": "宀 toit (le sens) + 女 femme (le son, ancien).",
+    "origine": "宀 toit (le sens) + 女 « femme » (le son, ancien).",
     "astuce": "Une femme assise sous un toit : la paix."
    },
    "cle": "宀",
@@ -3022,7 +2999,7 @@ const PAQUET = {
   "杭": {
    "hex": "676D",
    "indice": {
-    "origine": "木 arbre, bois (le sens) + 亢 kàng (le son).",
+    "origine": "木 arbre, bois (le sens) + 亢 kàng « haut, fier » (le son).",
     "astuce": ""
    },
    "cle": "木",
@@ -3035,7 +3012,7 @@ const PAQUET = {
     [
      "亢",
      "kàng",
-     "(ici pour le son)"
+     "haut, fier ; ici pour le son"
     ]
    ],
    "semantique": "木",
@@ -3056,7 +3033,7 @@ const PAQUET = {
   "苏": {
    "hex": "82CF",
    "indice": {
-    "origine": "Simplification de 蘇, plante (艹, le sens) + 穌 (le son).",
+    "origine": "Simplification de 蘇, plante (艹, le sens) + 穌 « revivre » (le son).",
     "astuce": ""
    },
    "cle": "艹",
@@ -3267,7 +3244,7 @@ const PAQUET = {
   "星": {
    "hex": "661F",
    "indice": {
-    "origine": "生 shēng (le son), sous 日, qui était d'abord 晶, trois étoiles. Le soleil n'y est pour rien.",
+    "origine": "生 shēng « naître » (le son), sous 日, qui était d'abord 晶, trois étoiles. Le soleil n'y est pour rien.",
     "astuce": ""
    },
    "cle": "日",
@@ -3292,7 +3269,7 @@ const PAQUET = {
   "挂": {
    "hex": "6302",
    "indice": {
-    "origine": "扌 main (le sens) + 圭 guī (le son, proche) : accrocher de la main.",
+    "origine": "扌 main (le sens) + 圭 guī « tablette de jade » (le son, proche) : accrocher de la main.",
     "astuce": ""
    },
    "cle": "扌",
@@ -3314,7 +3291,7 @@ const PAQUET = {
   "在": {
    "hex": "5728",
    "indice": {
-    "origine": "才 cái (le son, ancien) + un second composant de son, devenu 土 « terre » par erreur de copie.",
+    "origine": "才 cái « talent » (le son, ancien) + un second composant de son, devenu 土 « terre » par erreur de copie.",
     "astuce": ""
    },
    "cle": "土",
@@ -3339,7 +3316,7 @@ const PAQUET = {
   "放": {
    "hex": "653E",
    "indice": {
-    "origine": "方 fāng (le son) + 攵, une main qui agit (le sens) : lâcher.",
+    "origine": "方 fāng « carré » (le son) + 攵, une main qui agit (le sens) : lâcher.",
     "astuce": ""
    },
    "cle": "攵",
@@ -3434,7 +3411,7 @@ const PAQUET = {
   "许": {
    "hex": "8BB8",
    "indice": {
-    "origine": "讠 parole (le sens) + 午 wǔ (le son, ancien). Sens premier : « promettre, permettre ».",
+    "origine": "讠 parole (le sens) + 午 wǔ « midi » (le son, ancien). Sens premier : « promettre, permettre ».",
     "astuce": ""
    },
    "cle": "讠",
@@ -3478,7 +3455,7 @@ const PAQUET = {
   "眼": {
    "hex": "773C",
    "indice": {
-    "origine": "目 œil (le sens) + 艮 gèn (le son, ancien).",
+    "origine": "目 œil (le sens) + 艮 gèn « dur, coriace » (le son, ancien).",
     "astuce": ""
    },
    "cle": "目",
@@ -3491,7 +3468,7 @@ const PAQUET = {
     [
      "艮",
      "gěn",
-     "(ici pour le son)"
+     "dur, coriace ; ici pour le son"
     ]
    ],
    "semantique": "目",
@@ -3503,7 +3480,7 @@ const PAQUET = {
   "睛": {
    "hex": "775B",
    "indice": {
-    "origine": "目 œil (le sens) + 青 qīng (le son) : la pupille.",
+    "origine": "目 œil (le sens) + 青 qīng « bleu-vert » (le son) : la pupille.",
     "astuce": ""
    },
    "cle": "目",
@@ -3703,12 +3680,12 @@ const PAQUET = {
     [
      "又",
      "yòu",
-     "main (droite)"
+     "main droite, à trois doigts ; seul : de nouveau"
     ],
     [
      "寸",
      "cùn",
-     "pouce, main"
+     "main (un trait marque le bras) ; seul : pouce, la mesure"
     ]
    ],
    "semantique": "",
@@ -3729,7 +3706,7 @@ const PAQUET = {
   "起": {
    "hex": "8D77",
    "indice": {
-    "origine": "走 marcher (le sens) + 巳 (le son, ancien) : se lever.",
+    "origine": "走 marcher (le sens) + 巳 « 6ᵉ des douze branches du calendrier » (le son, ancien) : se lever.",
     "astuce": ""
    },
    "cle": "走",
@@ -3795,7 +3772,7 @@ const PAQUET = {
   "客": {
    "hex": "5BA2",
    "indice": {
-    "origine": "宀 toit (le sens) + 各 gè (le son, ancien) : l'invité.",
+    "origine": "宀 toit (le sens) + 各 gè « chacun » (le son, ancien) : l'invité.",
     "astuce": ""
    },
    "cle": "宀",
@@ -3922,7 +3899,7 @@ const PAQUET = {
   "吧": {
    "hex": "5427",
    "indice": {
-    "origine": "口 bouche (le sens : un mot de la voix) + 巴 bā (le son).",
+    "origine": "口 bouche (le sens : un mot de la voix) + 巴 bā « désirer » (le son).",
     "astuce": ""
    },
    "cle": "口",
@@ -3935,7 +3912,7 @@ const PAQUET = {
     [
      "巴",
      "bā",
-     "(ici pour le son)"
+     "désirer ; ici pour le son"
     ]
    ],
    "semantique": "口",
@@ -3944,7 +3921,7 @@ const PAQUET = {
   "厦": {
    "hex": "53A6",
    "indice": {
-    "origine": "Variante de 廈 : 广 un abri (le sens) + 夏 xià (le son, qui veut aussi dire « grand »).",
+    "origine": "Variante de 廈 : 广 un abri (le sens) + 夏 xià « été » (le son, qui veut aussi dire « grand »).",
     "astuce": ""
    },
    "cle": "厂",
@@ -4049,7 +4026,7 @@ const PAQUET = {
   "理": {
    "hex": "7406",
    "indice": {
-    "origine": "王, ici le jade 玉 (le sens) + 里 lǐ (le son). D'abord « polir le jade », puis « mettre en ordre ».",
+    "origine": "王, ici le jade 玉 (le sens) + 里 lǐ « village » (le son). D'abord « polir le jade », puis « mettre en ordre ».",
     "astuce": ""
    },
    "cle": "王",
@@ -4071,7 +4048,7 @@ const PAQUET = {
   "哈": {
    "hex": "54C8",
    "indice": {
-    "origine": "口 bouche (le sens) + 合 (le son).",
+    "origine": "口 bouche (le sens) + 合 « réunir » (le son).",
     "astuce": ""
    },
    "cle": "口",
@@ -4118,7 +4095,7 @@ const PAQUET = {
   "滨": {
    "hex": "6EE8",
    "indice": {
-    "origine": "氵 eau (le sens) + 宾 bīn (le son) : le rivage.",
+    "origine": "氵 eau (le sens) + 宾 bīn « invité » (le son) : le rivage.",
     "astuce": ""
    },
    "cle": "氵",
@@ -4143,7 +4120,7 @@ const PAQUET = {
   "喀": {
    "hex": "5580",
    "indice": {
-    "origine": "口 bouche (le sens) + 客 kè (le son). Sert surtout à transcrire des noms étrangers.",
+    "origine": "口 bouche (le sens) + 客 kè « invité » (le son). Sert surtout à transcrire des noms étrangers.",
     "astuce": ""
    },
    "cle": "口",
@@ -4190,7 +4167,7 @@ const PAQUET = {
   "济": {
    "hex": "6D4E",
    "indice": {
-    "origine": "Simplification de 濟 : 氵 eau (le sens) + 齐 qí (le son). Le nom d'une rivière, la Ji.",
+    "origine": "Simplification de 濟 : 氵 eau (le sens) + 齐 qí « égal, aligné » (le son). Le nom d'une rivière, la Ji.",
     "astuce": ""
    },
    "cle": "氵",
@@ -4296,7 +4273,7 @@ const PAQUET = {
   "陕": {
    "hex": "9655",
    "indice": {
-    "origine": "Simplification de 陝 : 阝 à gauche, la colline 阜 (le sens) + 夾 (le son, ancien).",
+    "origine": "Simplification de 陝 : 阝 à gauche, la colline 阜 (le sens) + 夾 « serrer entre deux » (le son, ancien).",
     "astuce": ""
    },
    "cle": "阝",
@@ -4318,7 +4295,7 @@ const PAQUET = {
   "浙": {
    "hex": "6D59",
    "indice": {
-    "origine": "氵 eau (le sens : le nom d'un fleuve) + 折 zhé (le son).",
+    "origine": "氵 eau (le sens : le nom d'un fleuve) + 折 zhé « plier, casser » (le son).",
     "astuce": ""
    },
    "cle": "氵",
@@ -4343,7 +4320,7 @@ const PAQUET = {
   "江": {
    "hex": "6C5F",
    "indice": {
-    "origine": "氵 eau (le sens) + 工 gōng (le son, ancien). D'abord le nom du Yangzi, puis « grand fleuve ».",
+    "origine": "氵 eau (le sens) + 工 gōng « travail » (le son, ancien). D'abord le nom du Yangzi, puis « grand fleuve ».",
     "astuce": ""
    },
    "cle": "氵",
@@ -4368,7 +4345,7 @@ const PAQUET = {
   "福": {
    "hex": "798F",
    "indice": {
-    "origine": "礻 autel (le sens) + 畐 fú (le son) : le bonheur que donnent les dieux.",
+    "origine": "礻 autel (le sens) + 畐 fú « remplir » (le son) : le bonheur que donnent les dieux.",
     "astuce": ""
    },
    "cle": "礻",
@@ -4518,7 +4495,7 @@ const PAQUET = {
   "新": {
    "hex": "65B0",
    "indice": {
-    "origine": "斤 hache (le sens : couper du bois) + 亲 qīn, abrégé (le son). « Nouveau » est un sens emprunté.",
+    "origine": "斤 hache (le sens : couper du bois) + 亲 qīn « proche, parent », abrégé (le son). « Nouveau » est un sens emprunté.",
     "astuce": ""
    },
    "cle": "斤",
@@ -4613,7 +4590,7 @@ const PAQUET = {
   "海": {
    "hex": "6D77",
    "indice": {
-    "origine": "氵 eau (le sens) + 每 měi (le son, ancien).",
+    "origine": "氵 eau (le sens) + 每 měi « chaque » (le son, ancien).",
     "astuce": ""
    },
    "cle": "氵",
@@ -4749,7 +4726,7 @@ const PAQUET = {
   "零": {
    "hex": "96F6",
    "indice": {
-    "origine": "雨 pluie (le sens) + 令 lìng (le son) : à l'origine, de grosses gouttes de pluie.",
+    "origine": "雨 pluie (le sens) + 令 lìng « ordonner » (le son) : à l'origine, de grosses gouttes de pluie.",
     "astuce": ""
    },
    "cle": "雨",
@@ -4771,7 +4748,7 @@ const PAQUET = {
   "百": {
    "hex": "767E",
    "indice": {
-    "origine": "一 (le sens) + 白 bái (le son).",
+    "origine": "一 (le sens) + 白 bái « blanc » (le son).",
     "astuce": ""
    },
    "cle": "白",
@@ -4855,7 +4832,7 @@ const PAQUET = {
   "病": {
    "hex": "75C5",
    "indice": {
-    "origine": "疒 maladie (le sens) + 丙 bǐng (le son).",
+    "origine": "疒 maladie (le sens) + 丙 bǐng « 3ᵉ des dix troncs du calendrier » (le son).",
     "astuce": ""
    },
    "cle": "疒",
@@ -4868,7 +4845,7 @@ const PAQUET = {
     [
      "丙",
      "bǐng",
-     "(composant de son : bǐng)"
+     "3ᵉ des dix troncs du calendrier ; ici pour le son"
     ]
    ],
    "semantique": "疒",
@@ -4877,7 +4854,7 @@ const PAQUET = {
   "疼": {
    "hex": "75BC",
    "indice": {
-    "origine": "疒 maladie (le sens) + 冬 dōng (le son, de loin).",
+    "origine": "疒 maladie (le sens) + 冬 dōng « hiver » (le son, de loin).",
     "astuce": ""
    },
    "cle": "疒",
@@ -4899,7 +4876,7 @@ const PAQUET = {
   "痛": {
    "hex": "75DB",
    "indice": {
-    "origine": "疒 maladie (le sens) + 甬 yǒng (le son, de loin).",
+    "origine": "疒 maladie (le sens) + 甬 yǒng « allée » (le son, de loin).",
     "astuce": ""
    },
    "cle": "疒",
@@ -4912,7 +4889,7 @@ const PAQUET = {
     [
      "甬",
      "yǒng",
-     "(composant de son : yǒng)"
+     "allée ; ici pour le son"
     ]
    ],
    "semantique": "疒",
@@ -4943,7 +4920,7 @@ const PAQUET = {
   "房": {
    "hex": "623F",
    "indice": {
-    "origine": "户 porte (le sens) + 方 fāng (le son) : la pièce, la chambre.",
+    "origine": "户 porte (le sens) + 方 fāng « carré » (le son) : la pièce, la chambre.",
     "astuce": ""
    },
    "cle": "户",
@@ -5040,7 +5017,7 @@ const PAQUET = {
   "纸": {
    "hex": "7EB8",
    "indice": {
-    "origine": "纟 soie (le sens) + 氏 shì (le son).",
+    "origine": "纟 soie (le sens) + 氏 shì « clan » (le son).",
     "astuce": ""
    },
    "cle": "纟",
@@ -5062,7 +5039,7 @@ const PAQUET = {
   "砚": {
    "hex": "781A",
    "indice": {
-    "origine": "石 pierre (le sens) + 见 jiàn (le son).",
+    "origine": "石 pierre (le sens) + 见 jiàn « voir » (le son).",
     "astuce": ""
    },
    "cle": "石",
@@ -5087,7 +5064,7 @@ const PAQUET = {
   "千": {
    "hex": "5343",
    "indice": {
-    "origine": "一 (le sens : un nombre) + 人 rén (le son, ancien).",
+    "origine": "一 (le sens : un nombre) + 人 rén « personne » (le son, ancien).",
     "astuce": ""
    },
    "cle": "十",
@@ -5229,7 +5206,7 @@ const PAQUET = {
   "的": {
    "hex": "7684",
    "indice": {
-    "origine": "白 blanc, clair (le sens) + 勺 sháo (le son) : d'abord « clair », puis emprunté pour la particule.",
+    "origine": "白 blanc, clair (le sens) + 勺 sháo « cuillère » (le son) : d'abord « clair », puis emprunté pour la particule.",
     "astuce": ""
    },
    "cle": "白",
@@ -5280,7 +5257,7 @@ const PAQUET = {
    "parties": [],
    "semantique": "",
    "phonetique": "",
-   "cleSens": "main (droite)"
+   "cleSens": "main droite, à trois doigts ; seul : de nouveau"
   },
   "哪": {
    "hex": "54EA",
@@ -5354,7 +5331,7 @@ const PAQUET = {
   "忙": {
    "hex": "5FD9",
    "indice": {
-    "origine": "忄 cœur (le sens) + 亡 wáng (le son). Les mêmes pièces qu'« oublier », le cœur à gauche.",
+    "origine": "忄 cœur (le sens) + 亡 wáng « périr, perdre » (le son). Les mêmes pièces qu'« oublier », le cœur à gauche.",
     "astuce": "Un cœur qui se perd : débordé."
    },
    "cle": "忄",
@@ -5376,7 +5353,7 @@ const PAQUET = {
   "忘": {
    "hex": "5FD8",
    "indice": {
-    "origine": "心 cœur (le sens) + 亡 wáng (le son). Les mêmes pièces qu'« occupé », le cœur en bas.",
+    "origine": "心 cœur (le sens) + 亡 wáng « périr, perdre » (le son). Les mêmes pièces qu'« occupé », le cœur en bas.",
     "astuce": "Ce qui sort du cœur est oublié."
    },
    "cle": "心",
@@ -5398,8 +5375,8 @@ const PAQUET = {
   "怕": {
    "hex": "6015",
    "indice": {
-    "origine": "忄 cœur (le sens) + 白 bái (le son).",
-    "astuce": ""
+    "origine": "忄 cœur (le sens) + 白 bái « blanc » (le son).",
+    "astuce": "Le cœur blanc de peur."
    },
    "cle": "忄",
    "parties": [
@@ -5416,53 +5393,6 @@ const PAQUET = {
    ],
    "semantique": "忄",
    "phonetique": "白"
-  },
-  "恭": {
-   "hex": "606D",
-   "indice": {
-    "origine": "共 gòng (le son) + le cœur en bas, sous la forme ⺗ (le sens) : respectueux.",
-    "astuce": ""
-   },
-   "cle": "⺗",
-   "parties": [
-    [
-     "共",
-     "gòng",
-     "ensemble"
-    ],
-    [
-     "⺗",
-     "",
-     "cœur (心 en bas, dans quelques caractères)"
-    ]
-   ],
-   "semantique": "⺗",
-   "phonetique": "共",
-   "confusions": [
-    9
-   ]
-  },
-  "喜": {
-   "hex": "559C",
-   "indice": {
-    "origine": "壴 tambour + 口 bouche : la joie, la fête.",
-    "astuce": ""
-   },
-   "cle": "口",
-   "parties": [
-    [
-     "壴",
-     "zhù",
-     "tambour"
-    ],
-    [
-     "口",
-     "kǒu",
-     "bouche"
-    ]
-   ],
-   "semantique": "",
-   "phonetique": ""
   },
   "您": {
    "hex": "60A8",
@@ -5485,6 +5415,28 @@ const PAQUET = {
    ],
    "semantique": "",
    "phonetique": ""
+  },
+  "姓": {
+   "hex": "59D3",
+   "indice": {
+    "origine": "女 femme (le sens) + 生 shēng « naître » (le son).",
+    "astuce": ""
+   },
+   "cle": "女",
+   "parties": [
+    [
+     "女",
+     "nǚ",
+     "femme"
+    ],
+    [
+     "生",
+     "shēng",
+     "naître, vivre ; ici pour le son"
+    ]
+   ],
+   "semantique": "女",
+   "phonetique": "生"
   },
   "贵": {
    "hex": "8D35",
@@ -5516,32 +5468,10 @@ const PAQUET = {
     0
    ]
   },
-  "姓": {
-   "hex": "59D3",
-   "indice": {
-    "origine": "女 femme (le sens) + 生 shēng (le son).",
-    "astuce": ""
-   },
-   "cle": "女",
-   "parties": [
-    [
-     "女",
-     "nǚ",
-     "femme"
-    ],
-    [
-     "生",
-     "shēng",
-     "naître, vivre ; ici pour le son"
-    ]
-   ],
-   "semantique": "女",
-   "phonetique": "生"
-  },
   "叫": {
    "hex": "53EB",
    "indice": {
-    "origine": "口 bouche (le sens) + 丩 jiū (le son) : d'abord « crier ».",
+    "origine": "口 bouche (le sens) + 丩 jiū « relier » (le son) : d'abord « crier ».",
     "astuce": ""
    },
    "cle": "口",
@@ -5554,7 +5484,7 @@ const PAQUET = {
     [
      "丩",
      "jiū",
-     "jiū (composant de son)"
+     "relier ; ici pour le son"
     ]
    ],
    "semantique": "口",
@@ -5632,7 +5562,7 @@ const PAQUET = {
   "他": {
    "hex": "4ED6",
    "indice": {
-    "origine": "亻 personne (le sens) + 也 yě (le son).",
+    "origine": "亻 personne (le sens) + 也 yě « aussi » (le son).",
     "astuce": ""
    },
    "cle": "亻",
@@ -5657,7 +5587,7 @@ const PAQUET = {
   "张": {
    "hex": "5F20",
    "indice": {
-    "origine": "弓 arc (le sens) + 长 cháng (le son) : d'abord « tendre un arc ».",
+    "origine": "弓 arc (le sens) + 长 cháng « long » (le son) : d'abord « tendre un arc ».",
     "astuce": ""
    },
    "cle": "弓",
@@ -5704,7 +5634,7 @@ const PAQUET = {
   "李": {
    "hex": "674E",
    "indice": {
-    "origine": "子 (le sens) + 來 (le son), dont le dessin s'est déformé en 木 « arbre ».",
+    "origine": "子 (le sens) + 來 « venir » (le son), dont le dessin s'est déformé en 木 « arbre ».",
     "astuce": "Un enfant sous un prunier."
    },
    "cle": "木",
@@ -5726,7 +5656,7 @@ const PAQUET = {
   "谁": {
    "hex": "8C01",
    "indice": {
-    "origine": "讠 parole (le sens) + 隹 zhuī (le son).",
+    "origine": "讠 parole (le sens) + 隹 zhuī « oiseau » (le son).",
     "astuce": ""
    },
    "cle": "讠",
@@ -5771,7 +5701,7 @@ const PAQUET = {
   "认": {
    "hex": "8BA4",
    "indice": {
-    "origine": "Simplification de 認 : 讠 parole (le sens) + 人 rén (le son, à la place de 忍 rěn).",
+    "origine": "Simplification de 認 : 讠 parole (le sens) + 人 rén « personne » (le son, à la place de 忍 rěn « endurer »).",
     "astuce": ""
    },
    "cle": "讠",
@@ -5793,7 +5723,7 @@ const PAQUET = {
   "识": {
    "hex": "8BC6",
    "indice": {
-    "origine": "Simplification de 識 : 讠 parole (le sens) + 只, à la place d'un composant de son ancien.",
+    "origine": "Simplification de 識 : 讠 parole (le sens) + 只 « seulement », à la place d'un composant de son ancien.",
     "astuce": ""
    },
    "cle": "讠",

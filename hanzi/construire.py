@@ -23,6 +23,8 @@ ICI = Path(__file__).resolve().parent
 TRAITS = ICI / "traits"
 SONS = ICI / "sons"
 CACHE = ICI / ".cache"
+# Un caractère (avec ou sans pinyin) suivi tout de suite de « (le son » : son sens manque.
+SON_SANS_SENS = re.compile(r"[㐀-鿿\U00020000-\U0002ffff](?: [a-zāáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜü]+)? \(le son")
 
 HANZI_WRITER = "https://cdn.jsdelivr.net/npm/hanzi-writer@3.7.2/dist/hanzi-writer.min.js"
 DONNEES = "https://cdn.jsdelivr.net/npm/hanzi-writer-data@2.0.1/{}.json"
@@ -71,6 +73,9 @@ def lire_paquet() -> tuple[list[dict], dict, dict, dict, list, dict]:
                 erreurs.append(f"ligne {n} : indice : « caractère | origine | astuce », l'une au moins remplie")
             elif len(champs[0]) == 1 and champs[0] in champs[1] + champs[2]:
                 erreurs.append(f"ligne {n} : l'indice de {champs[0]} ne doit pas contenir ce caractère")
+            elif m := SON_SANS_SENS.search(champs[1]):
+                erreurs.append(f"ligne {n} : composant de son sans son sens ({m.group(0)}) : "
+                               "écrire « 门 mén « porte » (le son) » (consigne du 2 décembre 2026)")
             else:
                 indices[champs[0]] = {"origine": champs[1], "astuce": champs[2]}
             continue

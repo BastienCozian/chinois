@@ -187,13 +187,11 @@ zheli | 这里 | zhe4 li3 | ici | | 我的朋友在这里 « mon ami est ici ».
 mang | 忙 | mang2 | occupé | | Le cœur à gauche, 忄. 忘 wàng « oublier » a les mêmes pièces, le cœur en bas.
 wang-oublier | 忘 | wang4 | oublier | | Le cœur en bas, 心. 忙 máng « occupé » a les mêmes pièces, le cœur à gauche.
 pa | 怕 | pa4 | avoir peur | | 我怕老虎 « j'ai peur des tigres ».
-gongxi | 恭喜 | gong1 xi3 | félicitations ; féliciter | aucun | 恭喜！« Félicitations ! » Le cœur de 恭 prend la forme ⺗.
 
 ## l6c | Leçon 6 · Votre nom, s'il vous plaît
 nin | 您 | nin2 | vous (de politesse) | | Une seule personne, avec respect. Pour « vous » à plusieurs : 你们.
-gui | 贵 | gui4 | cher ; honorable | | 太贵了 « trop cher ». Dans 您贵姓, il honore l'autre.
 xing | 姓 | xing4 | nom de famille ; avoir pour nom de famille | | 我姓张 « mon nom de famille est Zhang ».
-guixing | 贵姓 | gui4 xing4 | votre nom de famille (poli) | aucun | 您贵姓？— 我姓张。Jamais 贵 dans la réponse : on n'honore pas son propre nom.
+ninguixing | 您贵姓 | nin2 gui4 xing4 | Quel est votre nom de famille ? (poli) | aucun | Une formule, à apprendre d'un bloc : c'est ainsi qu'on l'emploie. 您贵姓？— 我姓张。Jamais 贵 dans la réponse : on n'honore pas son propre nom.
 jiao | 叫 | jiao4 | s'appeler ; appeler | | Suivi du nom complet ou du prénom : 我叫张京生. 姓 n'est suivi que du nom de famille.
 shenme | 什么 | shen2 me5 | quoi ; quel | | 什 se lit shén ici, shí dans 喀什.
 mingzi | 名字 | ming2 zi5 | nom | | 你叫什么名字？« Comment t'appelles-tu ? » Míngzi en Chine continentale.
@@ -210,7 +208,7 @@ hai | 海 | hai3 | mer | | 海是上海的海 « hǎi, c'est le hǎi de Shanghai
 ## composants
 幺 | petit fil (moitié de 糸)
 ⺮ | bambou (竹 en haut)
-丙 | (composant de son : bǐng)
+丙 | 3ᵉ des dix troncs du calendrier ; ici pour le son
 乂 | (croisement de traits)
 乙 | (forme crochue)
 令 | ordonner ; (ici, le son : lìng)
@@ -220,7 +218,7 @@ hai | 海 | hai3 | mer | | 海是上海的海 « hǎi, c'est le hǎi de Shanghai
 歹 | restes d'un corps, la mort
 氏 | clan ; (ici, le son : shì)
 玉 | jade
-甬 | (composant de son : yǒng)
+甬 | allée ; ici pour le son
 疒 | maladie
 白 | blanc
 石 | pierre
@@ -264,7 +262,7 @@ hai | 海 | hai3 | mer | | 海是上海的海 « hǎi, c'est le hǎi de Shanghai
 包 | envelopper
 彳 | pas, marcher
 旦 | aube
-寸 | pouce, main
+寸 | main (un trait marque le bras) ; seul : pouce, la mesure
 忄 | cœur (心 sur le côté)
 夬 | trancher
 木 | arbre
@@ -275,14 +273,14 @@ hai | 海 | hai3 | mer | | 海是上海的海 « hǎi, c'est le hǎi de Shanghai
 目 | œil
 大 | grand
 可 | pouvoir
-圣 | (ici, forme simplifiée)
+圣 | creuser (kū) ; ici pour le son, sans rapport avec 圣 shèng « saint »
 丿 | trait oblique
 兄 | frère aîné
 土 | terre
 礻 | autel, culte (示 sur le côté)
 ⺈ | (forme de 刀, couteau)
 丁 | clou
-亢 | (ici pour le son)
+亢 | haut, fier ; ici pour le son
 人 | personne
 兀 | (forme simple, sans sens ici)
 办 | (forme cursive, sans sens ici)
@@ -346,22 +344,22 @@ hai | 海 | hai3 | mer | | 海是上海的海 « hǎi, c'est le hǎi de Shanghai
 方 | carré, direction ; ici pour le son
 生 | naître, vivre ; ici pour le son
 疋 | pied (forme ancienne)
-艮 | (ici pour le son)
+艮 | dur, coriace ; ici pour le son
 象 | éléphant ; ici pour le son
 青 | bleu-vert ; ici pour le son
 乚 | (trait crochu)
 云 | nuage
-又 | main (droite)
+又 | main droite, à trois doigts ; seul : de nouveau
 各 | chacun ; ici pour le son
 天 | ciel
 己 | soi-même
-巴 | (ici pour le son)
+巴 | désirer ; ici pour le son
 糸 | fil de soie
 自 | soi ; à l'origine, le nez
 走 | marcher
 ⺍ | trois petits traits (le haut de 学)
 ⺗ | cœur (心 en bas, dans quelques caractères)
-丩 | jiū (composant de son)
+丩 | relier ; ici pour le son
 中 | milieu
 也 | aussi
 亡 | perdre ; disparaître
@@ -408,6 +406,8 @@ hai | 海 | hai3 | mer | | 海是上海的海 « hǎi, c'est le hǎi de Shanghai
 #   plusieurs caractères doit en avoir un : construire.py s'arrête sinon.
 #   <caractère ou mot> | <origine> | <astuce>
 # Origine : seulement ce qui est établi (écriture ancienne, composant de sens ou de son) ; pour un mot, le mot à mot.
+#   Un composant de son porte toujours son sens (consigne du 2 décembre 2026) : « + 门 mén « porte » (le son) ».
+#   construire.py s'arrête sinon. Une astuce bâtie sur ce sens ne le répète pas.
 #   Si un composant trompe (老 de 老虎 ne veut pas dire « vieux »), le dire.
 # Astuce : une image inventée pour la mémoire, affichée comme telle. Si l'origine est débattue, astuce seule.
 # L'indice d'un caractère ne le contient pas : il s'affiche pendant qu'on cherche à l'écrire.
@@ -415,38 +415,38 @@ hai | 海 | hai3 | mer | | 海是上海的海 « hǎi, c'est le hǎi de Shanghai
 ## indices
 你 | 亻 personne + 尔, ancienne façon de dire « tu » : la personne à qui l'on parle. |
 好 | 女 femme + 子 enfant. La lecture courante est « une femme et son enfant : c'est bien » ; d'autres lectures existent. |
-们 | 亻 personne (le sens) + 门 mén (le son). La porte n'a rien à voir avec le sens. |
-晚 | 日 soleil (le sens : un moment du jour) + 免 miǎn (le son, approché). | 免 veut dire « éviter » : le soleil nous évite, c'est le soir.
+们 | 亻 personne (le sens) + 门 mén « porte » (le son). La porte n'a rien à voir avec le sens. |
+晚 | 日 soleil (le sens : un moment du jour) + 免 miǎn « éviter » (le son, approché). | Le soleil nous évite : c'est le soir.
 上 | Écriture ancienne : un petit trait au-dessus d'une ligne, « au-dessus ». Rien à voir avec la divination 卜, malgré la ressemblance. |
 一 | Un trait, un. |
 二 | Deux traits, deux. |
 三 | Trois traits, trois. |
 开 | Simplification de 開 « ouvrir » : on a retiré la porte 門. | 廾 deux mains soulèvent la barre 一 de la porte.
-始 | 女 femme (le sens) + 台 (le son, qui ne s'entend plus guère). | Tout commence par une femme : la naissance.
-谢 | 讠 parole (le sens) + 射 shè (le son, proche). | 射 veut dire « tirer à l'arc » : une parole décochée vers l'autre.
-有 | 又 main (le son, à l'origine) + 月, ici la chair 肉 et non la lune. | L'image traditionnelle, que les plus anciennes écritures ne confirment pas : une main qui tient de la viande, « j'ai ».
-问 | 口 bouche (le sens) + 门 mén (le son, éloigné). | Une bouche à la porte : quelqu'un pose une question.
-题 | 页 tête (le sens : le mot désignait d'abord le front) + 是 shì (le son). Du front, ce qui vient en tête : le titre, le sujet. |
-吗 | 口 bouche (le sens : un mot de la voix) + 马 mǎ (le son). Le cheval n'a rien à voir. |
+始 | 女 femme (le sens) + 台 « estrade » (le son, qui ne s'entend plus guère). | Tout commence par une femme : la naissance.
+谢 | 讠 parole (le sens) + 射 shè « tirer à l'arc » (le son, proche). | Une parole décochée vers l'autre.
+有 | 又 « main » (le son, à l'origine) + 月, ici la chair 肉 et non la lune. | L'image traditionnelle, que les plus anciennes écritures ne confirment pas : une main qui tient de la viande, « j'ai ».
+问 | 口 bouche (le sens) + 门 mén « porte » (le son, éloigné). | Une bouche à la porte : quelqu'un pose une question.
+题 | 页 tête (le sens : le mot désignait d'abord le front) + 是 shì « être » (le son). Du front, ce qui vient en tête : le titre, le sujet. |
+吗 | 口 bouche (le sens : un mot de la voix) + 马 mǎ « cheval » (le son). Le cheval n'a rien à voir. |
 没 | 氵 eau (le sens) + une partie droite sans sens utile ici. Lu mò, le caractère veut dire « s'enfoncer, disparaître ». | Ce qui a coulé, on ne l'a plus.
 下 | Écriture ancienne : un petit trait sous une ligne, « en dessous ». Le contraire de 上. Rien à voir avec la divination 卜, malgré la ressemblance. |
-课 | 讠 parole (le sens) + 果 guǒ (le son, approché). | 果 veut dire « fruit » : le cours, fruit de la parole.
+课 | 讠 parole (le sens) + 果 guǒ « fruit » (le son, approché). | Le cours, fruit de la parole.
 再 | | Origine incertaine. Un trait 一 de plus posé sur 冉 : une fois de plus.
 见 | Simplification de 見 : un grand œil 目 sur des jambes 儿, quelqu'un qui voit. Le sens est bien « voir, rencontrer ». |
 两 | | Deux personnes 从 côte à côte dans un enclos 冂 : elles vont par deux.
 只 | Ici, simplification de 隻 : une main qui tient un oiseau, d'où le mot qui compte les animaux. | La forme actuelle ne le montre plus : un animal à la bouche 口 ouverte, sur deux pattes 八.
 老 | Écriture ancienne : une personne âgée aux longs cheveux, appuyée sur une canne. Sens : « vieux ». |
 虎 | Écriture ancienne : le dessin d'un tigre. 虍 en haut est sa tête ; 几 ne veut pas dire « petite table » ici. |
-跑 | 足 pied (le sens) + 包 bāo (le son, proche). |
+跑 | 足 pied (le sens) + 包 bāo « envelopper » (le son, proche). |
 得 | Écriture ancienne : une main 寸 qui ramasse un coquillage, une monnaie (devenu 旦), d'où « obtenir ». Comme particule, il a perdu ce sens. |
-快 | 忄 cœur (le sens : le caractère veut aussi dire « content ») + 夬 guài (le son, proche). | Quand on se dépêche, le cœur bat vite.
+快 | 忄 cœur (le sens : le caractère veut aussi dire « content ») + 夬 guài « trancher » (le son, proche). | Quand on se dépêche, le cœur bat vite.
 耳 | Écriture ancienne : le dessin d'une oreille. |
 朵 | Écriture ancienne : une tige qui ploie. 几 ne veut pas dire « petite table » ici. | Une oreille qui pend, comme une fleur sur sa branche 木.
 尾 | 尸 corps + 毛 poil : les poils au bout du corps. |
 巴 | Dans le mot « queue », simple terminaison, sans sens propre. | Sa dernière ligne se recourbe, comme une queue.
 真 | | Origine débattue. Ce qui tient droit 直 est vrai.
-奇 | 大 grand (le sens) + 可 kě (le son, ancien). |
-怪 | 忄 cœur (le sens) + 圣 (le son, ancien). Ici, sans rapport avec 圣 shèng « saint » d'aujourd'hui. | Le cœur qui s'inquiète de ce qui est bizarre.
+奇 | 大 grand (le sens) + 可 kě « pouvoir » (le son, ancien). |
+怪 | 忄 cœur (le sens) + 圣 kū « creuser » (le son, ancien) : un autre mot que 圣 shèng « saint » d'aujourd'hui. | Le cœur qui s'inquiète de ce qui est bizarre.
 你们 | « tu » + marque du pluriel des personnes. |
 晚上 | « soir » + 上, qui perd ici son sens « au-dessus ». |
 开始 | « ouvrir » + « commencer ». |
@@ -473,28 +473,28 @@ hai | 海 | hai3 | mer | | 海是上海的海 « hǎi, c'est le hǎi de Shanghai
 青 | Origine discutée. Le bas ressemble à 月, sans rapport avec la lune. |
 包 | Écriture ancienne : un enfant dans le ventre de sa mère, ou un bébé emmailloté : envelopper. |
 相 | 木 arbre + 目 œil : un œil qui regarde un arbre, « observer ». Le sens « l'un l'autre » est un emprunt du son. |
-想 | 心 cœur, l'esprit (le sens) + 相 xiāng (le son) : penser. |
-成 | 戊, une arme (le sens) + 丁 dīng (le son). Le petit 口 qu'on croit voir n'en est pas un, ni 千 « mille ». Sens : « achever, accomplir », d'où « devenir ». |
-都 | 阝 à droite, la ville 邑 (le sens) + 者 (le son, ancien). D'abord « grande ville, capitale ». |
+想 | 心 cœur, l'esprit (le sens) + 相 xiāng « l'un l'autre ; observer » (le son) : penser. |
+成 | 戊, une arme (le sens) + 丁 dīng « clou » (le son). Le petit 口 qu'on croit voir n'en est pas un, ni 千 « mille ». Sens : « achever, accomplir », d'où « devenir ». |
+都 | 阝 à droite, la ville 邑 (le sens) + 者 « celui qui » (le son, ancien). D'abord « grande ville, capitale ». |
 西 | | Origine discutée. Une lecture ancienne y voit un nid d'oiseau.
-安 | 宀 toit (le sens) + 女 femme (le son, ancien). | Une femme assise sous un toit : la paix.
+安 | 宀 toit (le sens) + 女 « femme » (le son, ancien). | Une femme assise sous un toit : la paix.
 重 | Écriture ancienne : un homme qui porte un sac, « lourd ». |
 庆 | Simplification de 慶 (1956), dont le cœur 心 disait la bonne fortune : « fêter ». |
-杭 | 木 arbre, bois (le sens) + 亢 kàng (le son). |
+杭 | 木 arbre, bois (le sens) + 亢 kàng « haut, fier » (le son). |
 州 | Écriture ancienne : un îlot dans une rivière. Puis une division du territoire, la préfecture. |
-苏 | Simplification de 蘇, plante (艹, le sens) + 穌 (le son). |
-厦 | Variante de 廈 : 广 un abri (le sens) + 夏 xià (le son, qui veut aussi dire « grand »). |
+苏 | Simplification de 蘇, plante (艹, le sens) + 穌 « revivre » (le son). |
+厦 | Variante de 廈 : 广 un abri (le sens) + 夏 xià « été » (le son, qui veut aussi dire « grand »). |
 门 | Simplification de 門 : le dessin d'une porte à deux battants. |
 岛 | 山 montagne (le sens) + 鸟 niǎo, oiseau (le son, ancien) : une île. |
 昆 | Écriture ancienne : le corps et les pattes d'un insecte. |
 明 | 日 soleil + 月 lune : le soleil qui se lève avant que la lune ne se couche, « lumineux ». |
 大 | Écriture ancienne : une personne debout, de face, « grand ». |
-理 | 王, ici le jade 玉 (le sens) + 里 lǐ (le son). D'abord « polir le jade », puis « mettre en ordre ». |
-哈 | 口 bouche (le sens) + 合 (le son). |
+理 | 王, ici le jade 玉 (le sens) + 里 lǐ « village » (le son). D'abord « polir le jade », puis « mettre en ordre ». |
+哈 | 口 bouche (le sens) + 合 « réunir » (le son). |
 尔 | Simplification de 爾 : à l'origine un tissu sur un métier à tisser, emprunté pour dire « tu ». Ici, simple son. |
-滨 | 氵 eau (le sens) + 宾 bīn (le son) : le rivage. |
-喀 | 口 bouche (le sens) + 客 kè (le son). Sert surtout à transcrire des noms étrangers. |
-济 | Simplification de 濟 : 氵 eau (le sens) + 齐 qí (le son). Le nom d'une rivière, la Ji. |
+滨 | 氵 eau (le sens) + 宾 bīn « invité » (le son) : le rivage. |
+喀 | 口 bouche (le sens) + 客 kè « invité » (le son). Sert surtout à transcrire des noms étrangers. |
+济 | Simplification de 濟 : 氵 eau (le sens) + 齐 qí « égal, aligné » (le son). Le nom d'une rivière, la Ji. |
 南 | Écriture ancienne : un vase à couvercle, emprunté pour son son pour dire « sud ». |
 什 | 亻 personne + 十 shí, dix (le son). Sens ancien : un groupe de dix familles, ou de dix soldats. |
 成都 | « devenir » + « capitale ». Origine du nom incertaine. Légende, rapportée par une géographie du Xᵉ siècle et rejetée par les historiens : selon le roi Tai des Zhou, un lieu met un an à devenir un bourg, deux une ville, trois une métropole. |
@@ -510,16 +510,16 @@ hai | 海 | hai3 | mer | | 海是上海的海 « hǎi, c'est le hǎi de Shanghai
 喀什 | Abrégé de 喀什噶尔, transcription du nom ouïghour Qeshqer : les caractères notent le son. |
 济南 | « la Ji » + « sud » : « au sud de la Ji », une rivière disparue en 1852 dans le lit du fleuve Jaune. |
 四 | Écriture ancienne : quatre traits 亖, comme 一 二 三. La forme actuelle est un emprunt, d'origine discutée. |
-陕 | Simplification de 陝 : 阝 à gauche, la colline 阜 (le sens) + 夾 (le son, ancien). |
-浙 | 氵 eau (le sens : le nom d'un fleuve) + 折 zhé (le son). |
-江 | 氵 eau (le sens) + 工 gōng (le son, ancien). D'abord le nom du Yangzi, puis « grand fleuve ». |
-福 | 礻 autel (le sens) + 畐 fú (le son) : le bonheur que donnent les dieux. |
+陕 | Simplification de 陝 : 阝 à gauche, la colline 阜 (le sens) + 夾 « serrer entre deux » (le son, ancien). |
+浙 | 氵 eau (le sens : le nom d'un fleuve) + 折 zhé « plier, casser » (le son). |
+江 | 氵 eau (le sens) + 工 gōng « travail » (le son, ancien). D'abord le nom du Yangzi, puis « grand fleuve ». |
+福 | 礻 autel (le sens) + 畐 fú « remplir » (le son) : le bonheur que donnent les dieux. |
 建 | | Origine discutée. Une main tient un pinceau 聿 pour tracer le plan, et 廴 s'avance : on construit.
 东 | Simplification de 東. Écriture ancienne : un sac fermé aux deux bouts, emprunté pour dire « est ». Le soleil 日 derrière un arbre 木 de 東 est une étymologie populaire. |
 云 | Écriture ancienne : un nuage qui s'enroule. La forme traditionnelle 雲 a ajouté la pluie 雨 ; la simplification revient à la forme ancienne. |
 黑 | Origine discutée. Le bas 灬 est le feu. | La suie noire au-dessus du foyer.
 龙 | Simplification de 龍 : le dessin d'un dragon. |
-新 | 斤 hache (le sens : couper du bois) + 亲 qīn, abrégé (le son). « Nouveau » est un sens emprunté. |
+新 | 斤 hache (le sens : couper du bois) + 亲 qīn « proche, parent », abrégé (le son). « Nouveau » est un sens emprunté. |
 疆 | 畺 (le sens et le son) : des champs 田 séparés par des traits, la limite. 土 terre et 弓 arc ont été ajoutés. |
 四川 | « quatre » + « rivière », mais le nom abrège « les quatre circuits » des Song. |
 陕西 | « (le col de) Shan » + « ouest » : à l'ouest du col de Shan. |
@@ -534,7 +534,7 @@ hai | 海 | hai3 | mer | | 海是上海的海 « hǎi, c'est le hǎi de Shanghai
 山 | Écriture ancienne : trois pics de montagne. |
 北 | Écriture ancienne : deux personnes dos à dos, « tourner le dos ». Le sens « nord » est venu ensuite. |
 京 | Écriture ancienne : un grand bâtiment sur une butte, d'où « capitale ». |
-海 | 氵 eau (le sens) + 每 měi (le son, ancien). |
+海 | 氵 eau (le sens) + 每 měi « chaque » (le son, ancien). |
 北京 | « nord » + « capitale » : la capitale du nord. |
 上海 | « sur » + « mer ». Le sens exact du nom est discuté. |
 闪 | Simplification de 閃 : 门 porte + 人 personne, quelqu'un qui franchit la porte en courant. D'où « apparaître un instant, briller par éclairs ». |
@@ -544,16 +544,16 @@ hai | 海 | hai3 | mer | | 海是上海的海 « hǎi, c'est le hǎi de Shanghai
 天 | Écriture ancienne : un homme debout, de face (大), la tête marquée en haut. | Le trait du haut : le ciel, au-dessus de l'homme.
 是 | | Origine obscure. Le soleil 日 au-dessus de tout : c'est ainsi.
 小 | Écriture ancienne : trois petits points, ou trois grains de sable. |
-星 | 生 shēng (le son), sous 日, qui était d'abord 晶, trois étoiles. Le soleil n'y est pour rien. |
-挂 | 扌 main (le sens) + 圭 guī (le son, proche) : accrocher de la main. |
-在 | 才 cái (le son, ancien) + un second composant de son, devenu 土 « terre » par erreur de copie. |
-放 | 方 fāng (le son) + 攵, une main qui agit (le sens) : lâcher. |
+星 | 生 shēng « naître » (le son), sous 日, qui était d'abord 晶, trois étoiles. Le soleil n'y est pour rien. |
+挂 | 扌 main (le sens) + 圭 guī « tablette de jade » (le son, proche) : accrocher de la main. |
+在 | 才 cái « talent » (le son, ancien) + un second composant de son, devenu 土 « terre » par erreur de copie. |
+放 | 方 fāng « carré » (le son) + 攵, une main qui agit (le sens) : lâcher. |
 光 | Écriture ancienne : un feu au-dessus de la tête d'une personne agenouillée. La lumière qui brille. |
 像 | 亻 personne (le sens) + 象 xiàng, l'éléphant (le son, même syllabe) : ressembler. |
-许 | 讠 parole (le sens) + 午 wǔ (le son, ancien). Sens premier : « promettre, permettre ». |
+许 | 讠 parole (le sens) + 午 wǔ « midi » (le son, ancien). Sens premier : « promettre, permettre ». |
 多 | Écriture ancienne : deux morceaux de viande 肉, devenus deux 夕 « soir » par ressemblance. | Deux morceaux de viande : c'est beaucoup.
-眼 | 目 œil (le sens) + 艮 gèn (le son, ancien). |
-睛 | 目 œil (le sens) + 青 qīng (le son) : la pupille. |
+眼 | 目 œil (le sens) + 艮 gèn « dur, coriace » (le son, ancien). |
+睛 | 目 œil (le sens) + 青 qīng « bleu-vert » (le son) : la pupille. |
 人 | Écriture ancienne : une personne debout, de profil, un bras et une jambe. |
 从 | Deux personnes 人, l'une suit l'autre : « suivre ». Le traditionnel 從 a ajouté la marche ; la forme simplifiée est la plus ancienne. Aujourd'hui, surtout « depuis, à partir de ». |
 众 | Trois personnes 人 : la foule. Le traditionnel 眾 met au-dessus un soleil, devenu un œil. |
@@ -574,16 +574,16 @@ hai | 海 | hai3 | mer | | 海是上海的海 « hǎi, c'est le hǎi de Shanghai
 眼睛 | « œil » + « pupille » : l'œil, les yeux. |
 对 | Simplification de 對, d'origine incertaine. Le sens « répondre, faire face » est un emprunt. | Une main 又 face à une autre 寸 : on se fait face.
 不 | Écriture ancienne : le calice d'une fleur, emprunté pour dire « ne pas ». |
-起 | 走 marcher (le sens) + 巳 (le son, ancien) : se lever. |
+起 | 走 marcher (le sens) + 巳 « 6ᵉ des douze branches du calendrier » (le son, ancien) : se lever. |
 关 | Simplification de 關 : une porte 門 fermée par deux barres de bois. La forme simplifiée a perdu la porte. |
 系 | Une main, abrégée en haut, qui tient des fils de soie 糸 : lier. Dans « relation », il remplace un caractère traditionnel à clé de la personne. |
-客 | 宀 toit (le sens) + 各 gè (le son, ancien) : l'invité. |
+客 | 宀 toit (le sens) + 各 gè « chacun » (le son, ancien) : l'invité. |
 气 | Écriture ancienne : des nuées qui passent dans le ciel. Le traditionnel 氣 y ajoute le riz 米. |
 休 | Une personne 亻 adossée à un arbre 木 : se reposer. |
 息 | 自, à l'origine le nez, au-dessus du cœur 心 : respirer, le souffle. |
 会 | Simplification de 會 : 合 « réunir » (le sens) + un composant de son ancien. |
 儿 | Simplification de 兒 : un nourrisson à la fontanelle encore ouverte, « enfant ». Dans « un moment », simple r ajouté à la syllabe d'avant. |
-吧 | 口 bouche (le sens : un mot de la voix) + 巴 bā (le son). |
+吧 | 口 bouche (le sens : un mot de la voix) + 巴 bā « désirer » (le son). |
 对不起 | 对 « faire face » + 不 « ne pas pouvoir » + 起 « se lever » : à peu près « ne pas pouvoir se tenir face à vous ». |
 没关系 | « ne pas (avoir) » + « lien, rapport » : cela n'a pas de rapport, pas d'incidence ; d'où « peu importe ». Le contraire, 有关系, veut dire « avoir de l'importance ». | L'image de l'enseignant : en Chine, les relations (guanxi) comptent beaucoup ; sans relation, ce n'est pas important.
 客气 | « invité » + « air, manière » : la politesse. |
@@ -598,26 +598,26 @@ hai | 海 | hai3 | mer | | 海是上海的海 « hǎi, c'est le hǎi de Shanghai
 八 | Écriture ancienne : deux traits qui s'écartent, « diviser » ; emprunté pour le son. |
 九 | Écriture ancienne : une main, le coude plié. |
 十 | | Origine discutée. Une croix : dix.
-零 | 雨 pluie (le sens) + 令 lìng (le son) : à l'origine, de grosses gouttes de pluie. |
-百 | 一 (le sens) + 白 bái (le son). |
+零 | 雨 pluie (le sens) + 令 lìng « ordonner » (le son) : à l'origine, de grosses gouttes de pluie. |
+百 | 一 (le sens) + 白 bái « blanc » (le son). |
 一百 | « un » + « cent ». |
 歹 | Écriture ancienne : des restes humains, des os. |
 尸 | Écriture ancienne : une personne aux jambes pliées, assise ou couchée. |
 疒 | Écriture ancienne : une personne couchée dans un lit, le malade. |
 死 | 歹 restes d'un corps (le sens) + un composant de son ancien. |
-病 | 疒 maladie (le sens) + 丙 bǐng (le son). |
+病 | 疒 maladie (le sens) + 丙 bǐng « 3ᵉ des dix troncs du calendrier » (le son). |
 生病 | « produire » + « maladie » : tomber malade. |
-疼 | 疒 maladie (le sens) + 冬 dōng (le son, de loin). |
-痛 | 疒 maladie (le sens) + 甬 yǒng (le son, de loin). |
+疼 | 疒 maladie (le sens) + 冬 dōng « hiver » (le son, de loin). |
+痛 | 疒 maladie (le sens) + 甬 yǒng « allée » (le son, de loin). |
 文房四宝 | « cabinet d'étude » + « quatre » + « trésors ». |
 笔 | Simplification de 筆 : bambou (le sens) + l'ancien dessin du pinceau (le son). | La forme simplifiée : un manche de bambou sur une touffe de poils 毛.
 墨 | 黑 hēi noir (le son ; les deux mots sont apparentés) + 土 terre (le sens). |
-纸 | 纟 soie (le sens) + 氏 shì (le son). |
-砚 | 石 pierre (le sens) + 见 jiàn (le son). |
+纸 | 纟 soie (le sens) + 氏 shì « clan » (le son). |
+砚 | 石 pierre (le sens) + 见 jiàn « voir » (le son). |
 文 | Écriture ancienne : une personne de face, un motif tatoué sur la poitrine. D'où « motif », puis « écrit, lettres ». |
-房 | 户 porte (le sens) + 方 fāng (le son) : la pièce, la chambre. |
+房 | 户 porte (le sens) + 方 fāng « carré » (le son) : la pièce, la chambre. |
 宝 | Simplification de 寶 : sous le toit 宀, du jade 玉 (et, en traditionnel, des coquillages et un composant de son). Le trésor qu'on garde chez soi. |
-千 | 一 (le sens : un nombre) + 人 rén (le son, ancien). |
+千 | 一 (le sens : un nombre) + 人 rén « personne » (le son, ancien). |
 万 | Simplification de 萬 : un scorpion, emprunté pour le son de « dix mille ». | Un nuage de scorpions : dix mille.
 竹 | Écriture ancienne : deux tiges de bambou et leurs feuilles. |
 糸 | Écriture ancienne : un écheveau de soie. |
@@ -625,7 +625,7 @@ hai | 海 | hai3 | mer | | 海是上海的海 « hǎi, c'est le hǎi de Shanghai
 土 | Écriture ancienne : une motte de terre sur le sol. |
 
 我 | Écriture ancienne : une arme en forme de trident (identification discutée), empruntée pour le son du pronom « je ». |
-的 | 白 blanc, clair (le sens) + 勺 sháo (le son) : d'abord « clair », puis emprunté pour la particule. |
+的 | 白 blanc, clair (le sens) + 勺 sháo « cuillère » (le son) : d'abord « clair », puis emprunté pour la particule. |
 朋 | Écriture ancienne : deux rangées de coquillages enfilés ; la forme s'est déformée en deux 月. | Deux lunes côte à côte : deux amis.
 友 | Deux mains droites 又 ; le Shuowen y voit deux mains qui s'aident. |
 朋友 | « ami » + « ami » : deux mots proches, réunis en un. |
@@ -634,31 +634,32 @@ hai | 海 | hai3 | mer | | 海是上海的海 « hǎi, c'est le hǎi de Shanghai
 哪里 | « quel » + « endroit ». |
 这 | Simplification de 這 : 辶 marcher (le sens) + un composant de son, remplacé par 文. |
 这里 | « ce » + « endroit ». |
-忙 | 忄 cœur (le sens) + 亡 wáng (le son). Les mêmes pièces qu'« oublier », le cœur à gauche. | Un cœur qui se perd : débordé.
-忘 | 心 cœur (le sens) + 亡 wáng (le son). Les mêmes pièces qu'« occupé », le cœur en bas. | Ce qui sort du cœur est oublié.
-怕 | 忄 cœur (le sens) + 白 bái (le son). |
-恭 | 共 gòng (le son) + le cœur en bas, sous la forme ⺗ (le sens) : respectueux. |
+忙 | 忄 cœur (le sens) + 亡 wáng « périr, perdre » (le son). Les mêmes pièces qu'« oublier », le cœur à gauche. | Un cœur qui se perd : débordé.
+忘 | 心 cœur (le sens) + 亡 wáng « périr, perdre » (le son). Les mêmes pièces qu'« occupé », le cœur en bas. | Ce qui sort du cœur est oublié.
+怕 | 忄 cœur (le sens) + 白 bái « blanc » (le son). | Le cœur blanc de peur.
+恭 | 共 gòng « ensemble » (le son) + le cœur en bas, sous la forme ⺗ (le sens) : respectueux. |
 喜 | 壴 tambour + 口 bouche : la joie, la fête. |
 恭喜 | « respectueusement » + « joie » : féliciter. |
 您 | 你 toi + 心 cœur : le « vous » de respect. |
 贵 | Simplification de 貴 : 贝 coquillage, la monnaie (le sens) + un composant de son : « cher ». |
-姓 | 女 femme (le sens) + 生 shēng (le son). |
+姓 | 女 femme (le sens) + 生 shēng « naître » (le son). |
 贵姓 | « honorable » + « nom de famille ». |
-叫 | 口 bouche (le sens) + 丩 jiū (le son) : d'abord « crier ». |
+您贵姓 | « vous » (de respect) + « honorable » + « nom de famille » : votre honorable nom ? |
+叫 | 口 bouche (le sens) + 丩 jiū « relier » (le son) : d'abord « crier ». |
 么 | Simplification de 麼 : on a gardé le bas, 幺 « petit ». |
 什么 | « quoi » : le mot à mot ne dit rien, à retenir en bloc. |
 名 | 夕 soir + 口 bouche : on dit son nom quand on ne se voit pas dans le noir (explication traditionnelle, discutée). |
 字 | 宀 toit (le sens) + 子 zǐ enfant (le son). |
 名字 | « nom personnel » + « nom de lettré » : en chinois moderne, un seul mot, « nom ». |
-他 | 亻 personne (le sens) + 也 yě (le son). |
-张 | 弓 arc (le sens) + 长 cháng (le son) : d'abord « tendre un arc ». |
+他 | 亻 personne (le sens) + 也 yě « aussi » (le son). |
+张 | 弓 arc (le sens) + 长 cháng « long » (le son) : d'abord « tendre un arc ». |
 王 | Écriture ancienne : une hache de cérémonie, symbole du pouvoir royal. « Trois traits, le ciel, l'homme et la terre » est une étymologie populaire. |
-李 | 子 (le sens) + 來 (le son), dont le dessin s'est déformé en 木 « arbre ». | Un enfant sous un prunier.
-谁 | 讠 parole (le sens) + 隹 zhuī (le son). |
+李 | 子 (le sens) + 來 « venir » (le son), dont le dessin s'est déformé en 木 « arbre ». | Un enfant sous un prunier.
+谁 | 讠 parole (le sens) + 隹 zhuī « oiseau » (le son). |
 师 | Simplification de 師 : la partie gauche réduite à un trait court et un trait long. |
 老师 | 老 n'est ici qu'un préfixe, comme dans 老虎 + « maître ». |
-认 | Simplification de 認 : 讠 parole (le sens) + 人 rén (le son, à la place de 忍 rěn). |
-识 | Simplification de 識 : 讠 parole (le sens) + 只, à la place d'un composant de son ancien. |
+认 | Simplification de 認 : 讠 parole (le sens) + 人 rén « personne » (le son, à la place de 忍 rěn « endurer »). |
+识 | Simplification de 識 : 讠 parole (le sens) + 只 « seulement », à la place d'un composant de son ancien. |
 认识 | « reconnaître » + « savoir » : connaître quelqu'un. |
 学 | Simplification de 學 : deux mains et des croisillons au-dessus d'un enfant 子 sous un toit ; le haut devient trois petits traits. |
 学生 | « étudier » + « personne qui… » (le 生 de 生日). |

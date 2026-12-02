@@ -45,7 +45,12 @@
 
    Récapitulatif à coller dans le terminal (boucle de retour vers l'instructeur) :
       <div class="quiz-recap" data-quiz="PAR-0001"></div>
-   Une ligne par exercice : « q2 FAUX(300) conf=sur, juste au 2e essai | Sujet ». */
+   Une ligne par exercice : « q2 FAUX(300) conf=sur, juste au 2e essai | Sujet ».
+
+   Récapitulatif partiel (demande de l'apprenant du 1er décembre 2026) : à l'événement « recap-partiel »,
+   envoyé par la zone « Consigne pour l'Agent Teach » du site publié (construire_formations.py), le
+   récapitulatif liste les exercices déjà tentés, en-tête « XXX-0001 · partiel : 9 sur 15 », puis
+   « reste : q10, q11… ». La boîte porte data-faits et data-total, que la zone lit pour ses boutons. */
 
 (function () {
   "use strict";
@@ -59,6 +64,7 @@
   // id -> { sujet, confiance, premier: { ok, valeur } | null, essais, reussi, solutionVue }
   const resultats = new Map();
   let total = 0;
+  let partiel = false; // récapitulatif partiel demandé (événement « recap-partiel »)
 
   function majScore() {
     const el = document.getElementById("score-quiz");
@@ -434,16 +440,28 @@
       boite.innerHTML = html;
       return;
     }
-    if (faits < total) {
+    // Récapitulatif partiel (zone « Consigne pour l'Agent Teach » du site publié, événement « recap-partiel ») :
+    // les exercices déjà tentés, en-tête « QUIZ · partiel : N sur T », puis « reste : q… ».
+    boite.dataset.faits = faits;
+    boite.dataset.total = total;
+    const incomplet = faits < total;
+    if (incomplet && !(partiel && faits > 0)) {
       html += "<p>Le récapitulatif à coller dans le terminal apparaîtra ici quand vous aurez tenté chaque exercice.</p>";
       boite.innerHTML = html;
       return;
     }
-    const lignes = [boite.dataset.quiz || "QUIZ"];
-    resultats.forEach(function (r, id) { lignes.push(ligneRecap(id, r)); });
+    const lignes = [(boite.dataset.quiz || "QUIZ") + (incomplet ? " · partiel : " + faits + " sur " + total : "")];
+    const reste = [];
+    resultats.forEach(function (r, id) {
+      if (r.premier || r.reporte) lignes.push(ligneRecap(id, r));
+      else reste.push(id);
+    });
+    if (reste.length) lignes.push("reste : " + reste.join(", "));
     const code = lignes.join("\n");
-    html += "<p>Copiez ce récapitulatif et collez-le dans le terminal : votre instructeur s'en sert pour calibrer la suite. " +
-      "Une erreur commise avec assurance est le signal le plus utile.</p>";
+    html += incomplet
+      ? "<p>Récapitulatif <strong>partiel</strong> : les exercices déjà tentés. Le récapitulatif complet viendra à la fin du quiz.</p>"
+      : "<p>Copiez ce récapitulatif et collez-le dans le terminal : votre instructeur s'en sert pour calibrer la suite. " +
+        "Une erreur commise avec assurance est le signal le plus utile.</p>";
     html += '<pre></pre><button type="button">Copier</button>';
     boite.innerHTML = html;
     const pre = boite.querySelector("pre");
@@ -479,6 +497,7 @@
       else if (exo.dataset.type === "texte") monterTexte(exo, r);
       if (exo.hasAttribute("data-papier")) monterPapier(exo, r);
     });
+    document.addEventListener("recap-partiel", function () { partiel = true; majRecap(); });
     majScore();
     majRecap();
   }

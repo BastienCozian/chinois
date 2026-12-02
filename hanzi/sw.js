@@ -1,6 +1,6 @@
 // Généré par construire.py : ne pas modifier l'en-tête à la main.
 // Cache hors ligne : la page marche sans réseau une fois ouverte.
-const VERSION = "hanzi-acf6214a55";
+const VERSION = "hanzi-f5fa4d0e6d";
 const FICHIERS = [
  "./",
  "index.html",
@@ -68,7 +68,6 @@ const FICHIERS = [
  "traits/54C8.json",
  "traits/54EA.json",
  "traits/5580.json",
- "traits/559C.json",
  "traits/56DB.json",
  "traits/571F.json",
  "traits/5728.json",
@@ -108,7 +107,6 @@ const FICHIERS = [
  "traits/5FEB.json",
  "traits/6015.json",
  "traits/602A.json",
- "traits/606D.json",
  "traits/606F.json",
  "traits/60A8.json",
  "traits/60F3.json",
@@ -212,7 +210,6 @@ const FICHIERS = [
  "sons/fang.mp3",
  "sons/gua.mp3",
  "sons/guangming.mp3",
- "sons/gui.mp3",
  "sons/hai.mp3",
  "sons/hao.mp3",
  "sons/haoxiang.mp3",

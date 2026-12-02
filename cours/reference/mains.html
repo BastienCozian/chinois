@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="fr" data-public>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>La main dans les caractères</title>
+<link rel="stylesheet" href="../assets/cours.css">
+<script src="../assets/ancres-details.js" defer></script>
+<script src="../assets/tableaux.js" defer></script>
+<style>
+  .schema { display: block; width: 100%; max-width: 36rem; height: auto; margin: 0 auto; }
+  .schema .car { fill: var(--encre); text-anchor: middle; font-family: "PingFang SC", "Noto Sans SC", "Microsoft YaHei", sans-serif; }
+  .schema .grand { font-size: 72px; }
+  .schema .moyen { font-size: 46px; fill: var(--accent); }
+  .schema .leg { fill: var(--encre-douce); font-family: var(--sans); font-size: 16px; text-anchor: middle; }
+  .schema .rang { fill: var(--encre); font-family: var(--sans); font-size: 16px; font-weight: 600; text-anchor: end; }
+  .schema .trait { stroke: var(--encre-douce); stroke-width: 1.2; fill: none; opacity: 0.6; }
+  .mains td { vertical-align: top; }
+  .mains td .grand { font-size: 1.6rem; }
+  .mains .num { font-family: var(--sans); font-size: 0.85rem; }
+</style>
+</head>
+<body>
+<main>
+  <nav class="fil-retour" aria-label="Retour"><a href="../index.html">← Les leçons</a><a href="../../">Prononciation et caractères</a></nav>
+
+<p class="surtitre">Chinois · Dossier</p>
+<h1>La main dans les caractères</h1>
+<p class="chapeau">Plus de quatre, en effet : au moins neuf des 214 clés du dictionnaire de Kangxi sont des mains, et deux formes de main n'ont pas de clé à elles. La bonne nouvelle : à part <span class="hz">手</span>, toutes reprennent un seul dessin, celui de <span class="hz">又</span>, une main à trois doigts.</p>
+
+<div class="meta">
+  <span><b>Durée</b> ≈ 15 min, exercices compris</span>
+  <span><b>Prérequis</b> <a href="cles.html#regle">clé et composant de son</a>, <a href="../lessons/0004-petite-etoile.html#cle-shou">la clé <span class="hz">手</span></a></span>
+  <span><b>Exercices réussis</b> <span id="score-quiz" class="score">0 / 0</span></span>
+</div>
+
+<div class="encadre">
+  <span class="titre">À la fin de ce dossier</span>
+  <p>Devant un caractère inconnu, vous repérerez la main sous ses formes courantes, vous direz ce qu'elle fait (elle saisit, elle frappe, elle tient un outil), et vous éviterez les deux fausses mains les plus fréquentes.</p>
+</div>
+
+<h2 id="deux-dessins">Deux dessins de la main</h2>
+
+<p><strong>La main entière, <span class="hz">手</span> <span class="py">shǒu</span></strong> : cinq doigts et le bras. À gauche d'un caractère, elle devient <span class="hz">扌</span> : <span class="hz">挂</span> « accrocher », <span class="hz">抱</span> « porter dans les bras », <span class="hz">打</span> « frapper ».</p>
+
+<p id="trois-doigts"><strong>La main des scribes, <span class="hz">又</span> <span class="py">yòu</span></strong> : une main droite réduite à trois doigts, vue de profil (Wiktionary, <a href="https://en.wiktionary.org/wiki/%E5%8F%88">又</a>, « Glyph origin »). Seul, le caractère ne veut plus dire « main » mais « de nouveau » ; la main ne survit que dans les caractères qui le contiennent. Les autres mains reprennent ce dessin : retournée, couchée, marquée d'un trait, vue d'en haut, doublée, ou tenant un objet.</p>
+
+<figure>
+<svg class="schema" viewBox="0 0 640 345" role="img" aria-label="手 et sa forme 扌 ; 又 et ses formes : ⺕, 寸, 爫, 廾, puis 攵, 殳, 聿, 支">
+  <text class="car grand" x="70" y="80">手</text>
+  <text class="leg" x="70" y="110">cinq doigts</text>
+  <path class="trait" d="M70 122 L70 158"/>
+  <text class="car moyen" x="70" y="205">扌</text>
+  <text class="leg" x="70" y="232">à gauche</text>
+
+  <text class="car grand" x="410" y="80">又</text>
+  <text class="leg" x="410" y="110">trois doigts</text>
+  <path class="trait" d="M410 122 L260 160 M410 122 L360 160 M410 122 L460 160 M410 122 L560 160"/>
+  <text class="rang" x="215" y="198">transformée</text>
+  <text class="car moyen" x="260" y="205">⺕</text><text class="leg" x="260" y="232">couchée</text>
+  <text class="car moyen" x="360" y="205">寸</text><text class="leg" x="360" y="232">bras marqué</text>
+  <text class="car moyen" x="460" y="205">爫</text><text class="leg" x="460" y="232">vue d'en haut</text>
+  <text class="car moyen" x="560" y="205">廾</text><text class="leg" x="560" y="232">deux mains</text>
+
+  <text class="rang" x="215" y="298">avec un objet</text>
+  <text class="car moyen" x="260" y="305">攵</text><text class="leg" x="260" y="332">un bâton</text>
+  <text class="car moyen" x="360" y="305">殳</text><text class="leg" x="360" y="332">un outil</text>
+  <text class="car moyen" x="460" y="305">聿</text><text class="leg" x="460" y="332">un pinceau</text>
+  <text class="car moyen" x="560" y="305">支</text><text class="leg" x="560" y="332">une branche</text>
+</svg>
+<figcaption class="note">Schéma : en bas à droite des formes « avec un objet », on retrouve <span class="hz">又</span> (dans <span class="hz">攵</span>, réduit à une croix). Il manque <span class="hz">𠂇</span>, la main gauche, décrite dans le tableau.</figcaption>
+</figure>
+
+<p id="ordre-grandeur"><strong>Ordre de grandeur.</strong> Dans les 9 574 caractères de Make Me a Hanzi (les données de vos Sinogrammes), 365 sont rangés sous <span class="hz">手</span> ou <span class="hz">扌</span>, la cinquième clé la plus fréquente, après l'eau, la bouche, l'herbe et l'arbre. Toutes les mains réunies en rangent 482, plus que l'eau (467). C'est un décompte des clés de classement : beaucoup d'autres caractères contiennent une main sans être rangés sous elle (<span class="hz">友</span> l'est sous <span class="hz">又</span>, mais <span class="hz">事</span> sous <span class="hz">亅</span>).</p>
+
+<h2 id="tableau">Les onze formes</h2>
+
+<div class="table-wrap">
+<table class="phrases mains">
+  <tr><th>Forme</th><th>Clé</th><th>Ce qu'elle montre</th><th>Où on la voit</th><th>Dans vos mots, et ailleurs</th></tr>
+  <tr id="m-shou"><td><span class="grand hz">手</span> <span class="hz">扌</span></td><td class="num">64</td><td>la main entière, cinq doigts</td><td><span class="hz">扌</span> à gauche ; <span class="hz">手</span> en bas</td><td><span class="hz">挂 抱 打</span> ; <span class="hz">拿</span> « prendre »</td></tr>
+  <tr id="m-you"><td><span class="grand hz">又</span></td><td class="num">29</td><td>la main droite, trois doigts</td><td>à droite, en bas</td><td><span class="hz">友</span> (deux mains), <span class="hz">对</span> (à gauche) ; <span class="hz">只</span>, en traditionnel <span class="hz">隻</span> : une main qui tient un oiseau</td></tr>
+  <tr id="m-zuo"><td><span class="grand hz">𠂇</span></td><td class="num">— (rangée sous 丿, n° 4)</td><td>la main gauche : <span class="hz">又</span> retourné</td><td>en haut à gauche</td><td><span class="hz">有</span> (le haut), <span class="hz">友</span> (le haut) ; <span class="hz">左</span> « gauche »</td></tr>
+  <tr id="m-xue"><td><span class="grand hz">⺕</span></td><td class="num">— (rangée sous 彐, n° 58)</td><td><span class="hz">又</span> couché, les trois doigts à l'horizontale</td><td>au milieu ou en bas</td><td><span class="hz">事</span> « affaire » (une main tient un drapeau), <span class="hz">雪</span> « neige », <span class="hz">争</span> « se disputer »</td></tr>
+  <tr id="m-cun"><td><span class="grand hz">寸</span></td><td class="num">41</td><td>une main, un trait marque le bras ; seul : « pouce », la mesure</td><td>à droite, en bas</td><td><span class="hz">对</span> (à droite), <span class="hz">得</span> (une main ramasse un coquillage), <span class="hz">射</span> de <span class="hz">谢</span></td></tr>
+  <tr id="m-zhao"><td><span class="grand hz">爪</span> <span class="hz">爫</span></td><td class="num">87</td><td>une main qui saisit par le dessus</td><td><span class="hz">爫</span> en haut</td><td><span class="hz">受</span> « recevoir » (<span class="hz">爫</span> en haut, <span class="hz">又</span> en bas : un objet passe de main en main), <span class="hz">采</span> « cueillir » (une main sur un arbre)</td></tr>
+  <tr id="m-gong"><td><span class="grand hz">廾</span></td><td class="num">55</td><td>les deux mains, <span class="hz">𠂇</span> + <span class="hz">又</span></td><td>en bas, souvent réduite à <span class="hz">八</span> ou <span class="hz">廾</span></td><td><span class="hz">开</span> (deux mains soulèvent la barre d'une porte), <span class="hz">共</span> (deux mains lèvent un objet), donc <span class="hz">恭</span></td></tr>
+  <tr id="m-pu"><td><span class="grand hz">攴</span> <span class="hz">攵</span></td><td class="num">66</td><td>une main tient un bâton : frapper, puis agir</td><td><span class="hz">攵</span> à droite</td><td><span class="hz">放</span> « lâcher » ; <span class="hz">教</span> « enseigner »</td></tr>
+  <tr id="m-shu"><td><span class="grand hz">殳</span></td><td class="num">79</td><td>une main tient un outil, une sorte de marteau</td><td>à droite</td><td><span class="hz">投</span> « lancer », <span class="hz">设</span> « installer »</td></tr>
+  <tr id="m-yu"><td><span class="grand hz">聿</span></td><td class="num">129</td><td>une main tient un pinceau</td><td>à droite, en haut</td><td><span class="hz">笔</span> en traditionnel <span class="hz">筆</span>, <span class="hz">书</span> en traditionnel <span class="hz">書</span></td></tr>
+  <tr id="m-zhi"><td><span class="grand hz">支</span></td><td class="num">65</td><td>une main tient une branche ; seul : « branche », « soutenir »</td><td>à droite</td><td><span class="hz">技</span> « technique » (ici pour le son)</td></tr>
+</table>
+</div>
+<p class="note">Origines : Wiktionary, sections « Glyph origin » de <a href="https://en.wiktionary.org/wiki/%E5%8F%88">又</a>, <a href="https://en.wiktionary.org/wiki/%F0%A0%82%87">𠂇</a>, <a href="https://en.wiktionary.org/wiki/%E5%BD%90">彐</a>, <a href="https://en.wiktionary.org/wiki/%E5%AF%B8">寸</a>, <a href="https://en.wiktionary.org/wiki/%E7%88%AA">爪</a>, <a href="https://en.wiktionary.org/wiki/%E5%BB%BE">廾</a>, <a href="https://en.wiktionary.org/wiki/%E6%94%B4">攴</a>, <a href="https://en.wiktionary.org/wiki/%E6%AE%B3">殳</a>, <a href="https://en.wiktionary.org/wiki/%E8%81%BF">聿</a>, <a href="https://en.wiktionary.org/wiki/%E6%94%AF">支</a>, <a href="https://en.wiktionary.org/wiki/%E4%BA%8B">事</a>, <a href="https://en.wiktionary.org/wiki/%E5%85%B1">共</a>, <a href="https://en.wiktionary.org/wiki/%E5%8F%97">受</a> (cette dernière donnée comme probable). Le trait de <span class="hz">寸</span> marque le coude selon Wiktionary, le pouls au poignet selon le <i>Shuowen</i>. L'origine de <span class="hz">对</span> est incertaine ; « une main face à l'autre » y reste une astuce. Si la main gauche <span class="hz">𠂇</span> s'affiche comme un carré vide, votre téléphone n'a pas la police : c'est le haut de <span class="hz">左</span>.</p>
+
+<h2 id="pieges">Trois pièges</h2>
+
+<ul>
+  <li id="piege-ai"><strong>Le <span class="hz">爫</span> de <span class="hz">爱</span> n'est pas une main.</strong> Les dictionnaires rangent <span class="hz">爱</span> sous <span class="hz">爫</span>, mais le haut de <span class="hz">愛</span> est la déformation d'un composant de son (Wiktionary, <a href="https://en.wiktionary.org/wiki/%E6%84%9B">愛</a>). La forme ressemble ; l'histoire, non.</li>
+  <li id="piege-ji"><strong><span class="hz">彐</span>, « groin de cochon », est souvent une main.</strong> C'est le nom de la clé n° 58 ; mais dans <span class="hz">事</span>, <span class="hz">雪</span>, <span class="hz">争</span>, la même forme est une main à trois doigts, couchée.</li>
+  <li id="piege-you-seul"><strong>Seuls, <span class="hz">又</span> et <span class="hz">寸</span> ne veulent plus dire « main ».</strong> <span class="hz">又</span> <span class="py">yòu</span> « de nouveau », <span class="hz">寸</span> <span class="py">cùn</span> « pouce » (la mesure). Comme composants, ils restent des mains.</li>
+</ul>
+
+<details id="retrouver">
+<summary>Les retrouver sans le tableau : trois questions</summary>
+<ol>
+  <li><strong>Cinq doigts ?</strong> Trois traits horizontaux coupés par un crochet (<span class="hz">扌</span>, <span class="hz">手</span>) : la main entière.</li>
+  <li><strong>Trois doigts ?</strong> Une forme qui rappelle <span class="hz">又</span>, à l'endroit, retournée (<span class="hz">𠂇</span>), couchée (<span class="hz">⺕</span>), vue d'en haut (<span class="hz">爫</span>), doublée (<span class="hz">廾</span>) : une main qui saisit ou qui porte.</li>
+  <li><strong>Un objet tenu à droite ?</strong> Bâton, outil, pinceau, branche (<span class="hz">攵 殳 聿 支</span>) : la main agit, et le caractère dit souvent une action (<span class="hz">放</span>, <span class="hz">教</span>, <span class="hz">投</span>).</li>
+</ol>
+</details>
+
+<h2 id="exercices">Exercices</h2>
+
+<div class="exo" id="q1" data-sujet="Trouver la main de 拿" data-type="qcm" data-reponse="3">
+  <span class="num-exo">Exercice 1</span>
+  <p><span class="hz">拿</span> <span class="py">ná</span> veut dire « prendre ». Où est la main ?</p>
+  <ol class="choix">
+    <li><span class="hz">人</span>, tout en haut</li>
+    <li><span class="hz">口</span>, au milieu</li>
+    <li><span class="hz">手</span>, tout en bas</li>
+    <li><span class="hz">一</span>, au milieu</li>
+  </ol>
+  <div class="solution"><p><span class="hz">手</span> en bas, sous sa forme entière : la main n'est pas toujours <span class="hz">扌</span> à gauche (<a href="#m-shou">tableau</a>). Le haut, <span class="hz">合</span> <span class="py">hé</span> « réunir », donne le son.</p></div>
+</div>
+
+<div class="exo" id="q2" data-sujet="Combien de mains dans 友" data-type="qcm" data-reponse="2">
+  <span class="num-exo">Exercice 2</span>
+  <p>Combien de mains dans <span class="hz">友</span> « ami » ?</p>
+  <ol class="choix">
+    <li>Aucune main</li>
+    <li>Deux mains</li>
+    <li>Une main</li>
+    <li>Trois mains</li>
+  </ol>
+  <div class="solution"><p>Deux : la main gauche <span class="hz">𠂇</span> en haut, la main droite <span class="hz">又</span> en bas. Le <i>Shuowen</i> y voit deux mains qui s'aident (<a href="#m-zuo">tableau</a>).</p></div>
+</div>
+
+<div class="exo" id="q3" data-sujet="Prédiction : le sens de 推 (扌 + 隹)" data-type="qcm" data-reponse="4">
+  <span class="num-exo">Exercice 3</span>
+  <p>Vous ne connaissez pas <span class="hz">推</span> <span class="py">tuī</span>. Il a <span class="hz">扌</span> à gauche et <span class="hz">隹</span> <span class="py">zhuī</span> « oiseau » à droite, comme <span class="hz">谁</span>. Que prédire de son sens ?</p>
+  <ol class="choix">
+    <li>Un oiseau à la queue courte</li>
+    <li>Un bruit fait avec la bouche</li>
+    <li>Un endroit au bord de l'eau</li>
+    <li>Un geste fait avec la main</li>
+  </ol>
+  <div class="solution"><p>Un geste de la main : <span class="hz">推</span> veut dire « pousser ». <span class="hz">隹</span> n'y donne que le son, comme dans <span class="hz">谁</span> <span class="py">shéi</span>. La clé dit le domaine, pas le mot exact.</p></div>
+</div>
+
+<div class="exo" id="q4" data-sujet="La main de 放" data-type="qcm" data-reponse="1">
+  <span class="num-exo">Exercice 4</span>
+  <p>Dans <span class="hz">放</span> <span class="py">fàng</span> « lâcher », quelle partie est une main ?</p>
+  <ol class="choix">
+    <li><span class="hz">攵</span>, à droite</li>
+    <li><span class="hz">方</span>, à gauche</li>
+    <li>Aucune des deux</li>
+    <li>Toutes les deux</li>
+  </ol>
+  <div class="solution"><p><span class="hz">攵</span>, la main qui tient un bâton : elle agit. <span class="hz">方</span> <span class="py">fāng</span> « carré » donne le son (<a href="#m-pu">tableau</a>).</p></div>
+</div>
+
+<div class="exo" id="q5" data-sujet="Piège : le 爫 de 爱" data-type="qcm" data-reponse="2">
+  <span class="num-exo">Exercice 5</span>
+  <p>Le haut de <span class="hz">爱</span> « aimer » ressemble à <span class="hz">爫</span>. Qu'était-il à l'origine ?</p>
+  <ol class="choix">
+    <li>Une main qui saisit d'en haut</li>
+    <li>Un composant de son déformé</li>
+    <li>Une griffe d'animal qui attrape</li>
+    <li>Deux mains qui offrent un cœur</li>
+  </ol>
+  <div class="solution"><p>Un composant de son, déformé au fil des copies. Les dictionnaires rangent quand même <span class="hz">爱</span> sous <span class="hz">爫</span> : le classement suit la forme, pas l'histoire (<a href="#piege-ai">pièges</a>).</p></div>
+</div>
+
+<div class="exo" id="q6" data-sujet="Le 共 de 恭" data-type="qcm" data-reponse="3">
+  <span class="num-exo">Exercice 6</span>
+  <p><span class="hz">恭</span> « respectueux » (leçon 6) a en haut <span class="hz">共</span> <span class="py">gòng</span>, qui donne le son. Que montrait <span class="hz">共</span> ?</p>
+  <ol class="choix">
+    <li>Deux personnes côte à côte</li>
+    <li>Une porte à deux battants</li>
+    <li>Deux mains qui lèvent un objet</li>
+    <li>Un arbre et toutes ses racines</li>
+  </ol>
+  <div class="solution"><p>Deux mains (<span class="hz">廾</span>, réduites à <span class="hz">八</span> en bas) qui lèvent un objet ; d'où « ensemble ». Un geste d'offrande, sous le cœur du respect (<a href="#m-gong">tableau</a>).</p></div>
+</div>
+
+<h2 id="fin">Récapitulatif</h2>
+
+<div class="quiz-recap" id="recapitulatif" data-quiz="CHI-MAINS"></div>
+
+
+<div class="encadre">
+  <span class="titre">Pour aller plus loin</span>
+  <p>Wiktionary, <a href="https://en.wiktionary.org/wiki/%E5%8F%88">又</a>, section « Glyph origin » (2 minutes) : les écritures anciennes de la main à trois doigts, et la liste des caractères qui la contiennent. Les clés de vos mots sont dans le dossier <a href="cles.html#c-shou">Les clés</a>.</p>
+</div>
+
+  <nav class="fil-retour bas" aria-label="Retour"><a href="../index.html">← Les leçons</a><a href="../../">Prononciation et caractères</a></nav>
+</main>
+
+<script src="../assets/quiz.js"></script>
+</body>
+</html>
