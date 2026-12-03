@@ -247,6 +247,18 @@ const PAQUET = {
     "xuesheng",
     "hai"
    ]
+  },
+  {
+   "id": "l7",
+   "titre": "Leçon 7 · Tout en douceur, 1ʳᵉ strophe (甜蜜蜜)",
+   "mots": [
+    "tianmimi",
+    "xiao-sourire",
+    "huar",
+    "kai",
+    "chunfeng",
+    "li-dans"
+   ]
   }
  ],
  "mots": {
@@ -1784,7 +1796,8 @@ const PAQUET = {
    "sens": "Li (nom de famille) ; prune",
    "son": true,
    "remarque": "",
-   "liste": "l6c"
+   "liste": "l6c",
+   "homophone": "=li3"
   },
   "shei": {
    "hz": "谁",
@@ -1841,6 +1854,74 @@ const PAQUET = {
    "son": true,
    "remarque": "海是上海的海 « hǎi, c'est le hǎi de Shanghai » : la façon de préciser un caractère.",
    "liste": "l6c"
+  },
+  "tianmimi": {
+   "hz": "甜蜜蜜",
+   "py": [
+    "tian2",
+    "mi4",
+    "mi4"
+   ],
+   "sens": "tout en douceur, si doux",
+   "son": false,
+   "remarque": "你笑得甜蜜蜜 « tu souris avec tant de douceur ». ABB, comme 亮晶晶 : 蜜蜜 garde son ton, tiánmìmì. 甜蜜 tiánmì « doux, tendre » est le mot de base.",
+   "liste": "l7",
+   "motAMot": "甜 « sucré » + 蜜蜜 « miel, miel » : 蜜蜜 peint la douceur, comme 晶晶 dans 亮晶晶."
+  },
+  "xiao-sourire": {
+   "hz": "笑",
+   "py": [
+    "xiao4"
+   ],
+   "sens": "sourire ; rire",
+   "son": true,
+   "remarque": "你笑得甜蜜蜜. Ne pas confondre avec 小 xiǎo « petit » : même syllabe, autre ton.",
+   "liste": "l7"
+  },
+  "huar": {
+   "hz": "花儿",
+   "py": [
+    "hua1",
+    "r5"
+   ],
+   "sens": "fleur",
+   "son": false,
+   "remarque": "儿 ne fait pas de syllabe : on dit huār, comme 一会儿 yīhuìr. 花 huā seul veut dire la même chose.",
+   "liste": "l7",
+   "motAMot": "« fleur » + 儿 : le r ajouté à huā, la fleur de la langue parlée et des chansons."
+  },
+  "kai": {
+   "hz": "开",
+   "py": [
+    "kai1"
+   ],
+   "sens": "s'ouvrir, éclore ; ouvrir",
+   "son": true,
+   "remarque": "花儿开在春风里 « une fleur qui s'ouvre dans la brise du printemps ». Le 开 de 开始.",
+   "liste": "l7"
+  },
+  "chunfeng": {
+   "hz": "春风",
+   "py": [
+    "chun1",
+    "feng1"
+   ],
+   "sens": "brise de printemps",
+   "son": false,
+   "remarque": "",
+   "liste": "l7",
+   "motAMot": "« printemps » + « vent » : la brise de printemps."
+  },
+  "li-dans": {
+   "hz": "里",
+   "py": [
+    "li3"
+   ],
+   "sens": "dans, à l'intérieur de (après un nom)",
+   "son": true,
+   "remarque": "在春风里 « dans la brise du printemps » : 在 + lieu + 里. Le même 里 « endroit » que dans 哪里 et 这里.",
+   "liste": "l7",
+   "homophone": "=li3"
   }
  },
  "caracteres": {
@@ -5771,6 +5852,131 @@ const PAQUET = {
    "confusions": [
     3
    ]
+  },
+  "甜": {
+   "hex": "751C",
+   "indice": {
+    "origine": "舌 langue + 甘 « doux, savoureux » : ce qui est doux à la langue.",
+    "astuce": ""
+   },
+   "cle": "甘",
+   "parties": [
+    [
+     "舌",
+     "shé",
+     "langue"
+    ],
+    [
+     "甘",
+     "gān",
+     "doux, savoureux"
+    ]
+   ],
+   "semantique": "",
+   "phonetique": ""
+  },
+  "蜜": {
+   "hex": "871C",
+   "indice": {
+    "origine": "虫 insecte, ici l'abeille (le sens) + 宓 mì « paisible » (le son, même syllabe).",
+    "astuce": ""
+   },
+   "cle": "虫",
+   "parties": [
+    [
+     "宓",
+     "mì",
+     "paisible"
+    ],
+    [
+     "虫",
+     "chóng",
+     "insecte"
+    ]
+   ],
+   "semantique": "虫",
+   "phonetique": "宓"
+  },
+  "笑": {
+   "hex": "7B11",
+   "indice": {
+    "origine": "D'abord écrit avec 艸 herbe et 犬 chien ; puis réécrit ⺮ bambou + 夭 yāo « jeune, plein d'entrain » (le son, ancien). Le bambou n'a pas de lien établi avec le rire.",
+    "astuce": "Quelqu'un 夭 plié de rire sous les feuilles de bambou ⺮."
+   },
+   "cle": "⺮",
+   "parties": [
+    [
+     "⺮",
+     "zhú",
+     "bambou (竹 en haut)"
+    ],
+    [
+     "夭",
+     "yāo",
+     "jeune, plein d'entrain"
+    ]
+   ],
+   "semantique": "",
+   "phonetique": ""
+  },
+  "花": {
+   "hex": "82B1",
+   "indice": {
+    "origine": "艹 herbe, plante (le sens) + 化 huà « changer » (le son).",
+    "astuce": "La plante qui change : elle fleurit."
+   },
+   "cle": "艹",
+   "parties": [
+    [
+     "艹",
+     "cǎo",
+     "herbe, plante (艸 en haut)"
+    ],
+    [
+     "化",
+     "huà",
+     "changer"
+    ]
+   ],
+   "semantique": "",
+   "phonetique": ""
+  },
+  "春": {
+   "hex": "6625",
+   "indice": {
+    "origine": "Écriture ancienne : 艸 herbe + 日 soleil (le sens) + 屯 tún « camp ; amasser » (le son). Le haut a fondu l'herbe et 屯 en un seul dessin.",
+    "astuce": "Les pousses qui sortent au soleil."
+   },
+   "cle": "日",
+   "parties": [],
+   "semantique": "日",
+   "phonetique": "",
+   "cleSens": "soleil, jour",
+   "confusions": [
+    4
+   ]
+  },
+  "风": {
+   "hex": "98CE",
+   "indice": {
+    "origine": "Simplification de 風 : d'abord le dessin du phénix 鳳, emprunté pour son son ; sa plume, mal recopiée, est devenue 虫 « insecte ». La forme simplifiée garde le cadre 几 et y met une croix 乂.",
+    "astuce": ""
+   },
+   "cle": "风",
+   "parties": [
+    [
+     "几",
+     "jǐ",
+     "petite table"
+    ],
+    [
+     "乂",
+     "yì",
+     "(croisement de traits)"
+    ]
+   ],
+   "semantique": "",
+   "phonetique": ""
   }
  },
  "homophones": {
@@ -5787,6 +5993,13 @@ const PAQUET = {
     "shi-pierre"
    ],
    "son": "n10"
+  },
+  "=li3": {
+   "mots": [
+    "li-nom",
+    "li-dans"
+   ],
+   "son": "li-nom"
   }
  },
  "confusions": [

@@ -205,6 +205,14 @@ renshi | 认识 | ren4 shi5 | connaître (quelqu'un) | | Rènshi en Chine contin
 xuesheng | 学生 | xue2 sheng1 | élève, étudiant | | En parlant, souvent xuésheng (la méthode l'écrit ainsi).
 hai | 海 | hai3 | mer | | 海是上海的海 « hǎi, c'est le hǎi de Shanghai » : la façon de préciser un caractère.
 
+## l7 | Leçon 7 · Tout en douceur, 1ʳᵉ strophe (甜蜜蜜)
+tianmimi | 甜蜜蜜 | tian2 mi4 mi4 | tout en douceur, si doux | aucun | 你笑得甜蜜蜜 « tu souris avec tant de douceur ». ABB, comme 亮晶晶 : 蜜蜜 garde son ton, tiánmìmì. 甜蜜 tiánmì « doux, tendre » est le mot de base.
+xiao-sourire | 笑 | xiao4 | sourire ; rire | | 你笑得甜蜜蜜. Ne pas confondre avec 小 xiǎo « petit » : même syllabe, autre ton.
+huar | 花儿 | hua1 r5 | fleur | aucun | 儿 ne fait pas de syllabe : on dit huār, comme 一会儿 yīhuìr. 花 huā seul veut dire la même chose.
+kai | 开 | kai1 | s'ouvrir, éclore ; ouvrir | | 花儿开在春风里 « une fleur qui s'ouvre dans la brise du printemps ». Le 开 de 开始.
+chunfeng | 春风 | chun1 feng1 | brise de printemps | aucun |
+li-dans | 里 | li3 | dans, à l'intérieur de (après un nom) | syllabe li3 | 在春风里 « dans la brise du printemps » : 在 + lieu + 里. Le même 里 « endroit » que dans 哪里 et 这里.
+
 ## composants
 幺 | petit fil (moitié de 糸)
 ⺮ | bambou (竹 en haut)
@@ -377,6 +385,12 @@ hai | 海 | hai3 | mer | | 海是上海的海 « hǎi, c'est le hǎi de Shanghai
 那 | là, cela
 长 | long
 隹 | oiseau
+化 | changer
+夭 | jeune, plein d'entrain
+宓 | paisible
+甘 | doux, savoureux
+舌 | langue
+虫 | insecte
 
 # Section « confusions » : clés et composants qui se ressemblent (consigne du 25 novembre 2026).
 #   <caractère> | <caractère> | <message : ce qui les distingue à l'œil>
@@ -663,3 +677,12 @@ hai | 海 | hai3 | mer | | 海是上海的海 « hǎi, c'est le hǎi de Shanghai
 认识 | « reconnaître » + « savoir » : connaître quelqu'un. |
 学 | Simplification de 學 : deux mains et des croisillons au-dessus d'un enfant 子 sous un toit ; le haut devient trois petits traits. |
 学生 | « étudier » + « personne qui… » (le 生 de 生日). |
+甜 | 舌 langue + 甘 « doux, savoureux » : ce qui est doux à la langue. |
+蜜 | 虫 insecte, ici l'abeille (le sens) + 宓 mì « paisible » (le son, même syllabe). |
+笑 | D'abord écrit avec 艸 herbe et 犬 chien ; puis réécrit ⺮ bambou + 夭 yāo « jeune, plein d'entrain » (le son, ancien). Le bambou n'a pas de lien établi avec le rire. | Quelqu'un 夭 plié de rire sous les feuilles de bambou ⺮.
+花 | 艹 herbe, plante (le sens) + 化 huà « changer » (le son). | La plante qui change : elle fleurit.
+春 | Écriture ancienne : 艸 herbe + 日 soleil (le sens) + 屯 tún « camp ; amasser » (le son). Le haut a fondu l'herbe et 屯 en un seul dessin. | Les pousses qui sortent au soleil.
+风 | Simplification de 風 : d'abord le dessin du phénix 鳳, emprunté pour son son ; sa plume, mal recopiée, est devenue 虫 « insecte ». La forme simplifiée garde le cadre 几 et y met une croix 乂. |
+春风 | « printemps » + « vent » : la brise de printemps. |
+花儿 | « fleur » + 儿 : le r ajouté à huā, la fleur de la langue parlée et des chansons. |
+甜蜜蜜 | 甜 « sucré » + 蜜蜜 « miel, miel » : 蜜蜜 peint la douceur, comme 晶晶 dans 亮晶晶. |
