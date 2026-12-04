@@ -29,6 +29,8 @@
       data-dit (facultatif) : formes prononcées (changements de ton) ; les taper ne compte pas comme
       un essai, le retour rappelle que le pinyin écrit le ton du dictionnaire.
       Des syllabes justes sans aucun ton ne comptent pas non plus comme un essai : on demande les tons.
+      Tons tapés en chiffres : sous le champ, « Vous écrivez : shěnme » montre la saisie accentuée,
+      pour voir un chiffre mal tapé avant de valider (demande de l'apprenant, 4 décembre 2026).
 
    Avant le premier essai, l'apprenant déclare sa confiance (sûr, j'hésite, au hasard).
    Le premier essai est celui qui compte pour le récapitulatif ; on peut ensuite réessayer
@@ -229,6 +231,24 @@
     }
     return { lettres: lettres, tons: tons, hz: hz };
   }
+  /* Pinyin à chiffres → pinyin à accents, pour l'aperçu sous le champ (shen2me → shénme ; 5 = neutre). */
+  const MARQUES = { a: "āáǎà", e: "ēéěè", i: "īíǐì", o: "ōóǒò", u: "ūúǔù", "ü": "ǖǘǚǜ" };
+  function accentuer(texte) {
+    return String(texte).replace(/([a-zü:]+)([1-5])/gi, function (m, syl, ton) {
+      const s = syl.replace(/u:|v/g, "ü").replace(/U:|V/g, "Ü");
+      if (ton === "5") return s;
+      const bas = s.toLowerCase();
+      let i = bas.indexOf("a");
+      if (i < 0) i = bas.indexOf("e");
+      if (i < 0) i = bas.indexOf("ou");
+      if (i < 0) for (let k = bas.length - 1; k >= 0; k--) if ("iouü".includes(bas[k])) { i = k; break; }
+      if (i < 0) return s + ton;
+      let c = MARQUES[bas[i]][Number(ton) - 1];
+      if (s[i] !== bas[i]) c = c.toUpperCase();
+      return s.slice(0, i) + c + s.slice(i + 1);
+    });
+  }
+
   function memeChinois(a, b) {
     if (a.hz || b.hz) return a.hz === b.hz && a.lettres === b.lettres;
     return a.lettres !== "" && a.lettres === b.lettres && a.tons === b.tons;
@@ -256,12 +276,22 @@
     ret.className = "retour";
     ret.setAttribute("aria-live", "polite");
     ligne.append(input, bouton, ret);
+    const apercu = document.createElement("div");
+    apercu.className = "apercu-pinyin";
+    apercu.hidden = true;
+    function majApercu() {
+      const v = input.value;
+      apercu.hidden = !/[a-zü:][1-5]/i.test(v);
+      apercu.textContent = apercu.hidden ? "" : "Vous écrivez : " + accentuer(v.trim());
+    }
+    input.addEventListener("input", majApercu);
 
     const conf = monterConfiance(exo, r);
     const sol = exo.querySelector(".solution");
     exo.insertBefore(ligne, sol || null);
     exo.insertBefore(conf.ligne, ligne);
     const boutonSol = preparerSolution(exo, r);
+    ligne.after(apercu);
 
     function verifier() {
       if (r.reussi) return;
