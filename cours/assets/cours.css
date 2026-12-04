@@ -511,6 +511,9 @@ button.son { font-size: 0.8rem; padding: 0.15rem 0.55rem; margin-left: 0.3rem; v
 .paroles { list-style: none; padding-left: 0; }
 .paroles li { margin: 0 0 0.9rem; }
 .paroles .hz, .paroles .py, .paroles .lit { display: block; }
+/* Mot à mot sous la traduction (consigne de l'apprenant, 4 décembre 2026) */
+.paroles .mam { display: block; font-family: var(--sans); font-size: 0.8rem; color: var(--encre-douce); }
+.paroles .mam::before { content: "mot à mot : "; font-style: italic; }
 .paroles .bis { font-family: var(--sans); font-size: 0.8rem; color: var(--encre-douce); }
 
 /* Repli : cacher le chinois ou le français pour s'interroger soi-même (assets/son.js) */

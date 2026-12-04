@@ -1708,7 +1708,7 @@ const PAQUET = {
    ],
    "sens": "nom de famille ; avoir pour nom de famille",
    "son": true,
-   "remarque": "我姓张 « mon nom de famille est Zhang ».",
+   "remarque": "我姓张 « mon nom de famille est Zhang », mot à mot « moi · avoir pour nom · Zhang ».",
    "liste": "l6c"
   },
   "ninguixing": {
@@ -1742,7 +1742,7 @@ const PAQUET = {
    ],
    "sens": "quoi ; quel",
    "son": true,
-   "remarque": "什 se lit shén ici, shí dans 喀什.",
+   "remarque": "什 se lit shén, 2ᵉ ton, ici ; shí dans 喀什. 么 au ton neutre.",
    "liste": "l6c",
    "motAMot": "« quoi » : le mot à mot ne dit rien, à retenir en bloc."
   },
@@ -1754,7 +1754,7 @@ const PAQUET = {
    ],
    "sens": "nom",
    "son": true,
-   "remarque": "你叫什么名字？« Comment t'appelles-tu ? » Míngzi en Chine continentale.",
+   "remarque": "你叫什么名字？« Comment t'appelles-tu ? », mot à mot « toi · s'appeler · quel · nom ? ». Míngzi en Chine continentale : 字 au ton neutre.",
    "liste": "l6c",
    "motAMot": "« nom personnel » + « nom de lettré » : en chinois moderne, un seul mot, « nom »."
   },
@@ -1806,7 +1806,7 @@ const PAQUET = {
    ],
    "sens": "qui",
    "son": true,
-   "remarque": "On entend aussi shuí, la lecture littéraire. 他是谁？« Qui est-ce ? »",
+   "remarque": "On entend aussi shuí, la lecture littéraire. 他是谁？« Qui est-ce ? », mot à mot « lui · être · qui ? ».",
    "liste": "l6c"
   },
   "laoshi": {

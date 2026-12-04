@@ -190,16 +190,16 @@ pa | 怕 | pa4 | avoir peur | | 我怕老虎 « j'ai peur des tigres ».
 
 ## l6c | Leçon 6 · Votre nom, s'il vous plaît
 nin | 您 | nin2 | vous (de politesse) | | Une seule personne, avec respect. Pour « vous » à plusieurs : 你们.
-xing | 姓 | xing4 | nom de famille ; avoir pour nom de famille | | 我姓张 « mon nom de famille est Zhang ».
-ninguixing | 您贵姓 | nin2 gui4 xing4 | Quel est votre nom de famille ? (poli) | aucun | Une formule, à apprendre d'un bloc : c'est ainsi qu'on l'emploie. 您贵姓？— 我姓张。Jamais 贵 dans la réponse : on n'honore pas son propre nom.
+xing | 姓 | xing4 | nom de famille ; avoir pour nom de famille | | 我姓张 « mon nom de famille est Zhang », mot à mot « moi · avoir pour nom · Zhang ».
+ninguixing | 您贵姓 | nin2 gui4 xing4 | Quel est votre nom de famille ? (poli) | aucun | Une formule, à apprendre d'un bloc : c'est ainsi qu'on l'emploie. Mot à mot : « vous · honorable · nom de famille ? ». 您贵姓？— 我姓张。Jamais 贵 dans la réponse : on n'honore pas son propre nom.
 jiao | 叫 | jiao4 | s'appeler ; appeler | | Suivi du nom complet ou du prénom : 我叫张京生. 姓 n'est suivi que du nom de famille.
-shenme | 什么 | shen2 me5 | quoi ; quel | | 什 se lit shén ici, shí dans 喀什.
-mingzi | 名字 | ming2 zi5 | nom | | 你叫什么名字？« Comment t'appelles-tu ? » Míngzi en Chine continentale.
+shenme | 什么 | shen2 me5 | quoi ; quel | | 什 se lit shén, 2ᵉ ton, ici ; shí dans 喀什. 么 au ton neutre.
+mingzi | 名字 | ming2 zi5 | nom | | 你叫什么名字？« Comment t'appelles-tu ? », mot à mot « toi · s'appeler · quel · nom ? ». Míngzi en Chine continentale : 字 au ton neutre.
 ta | 他 | ta1 | il, lui | | 她 « elle » se dit pareil, tā.
 zhang | 张 | zhang1 | Zhang (nom de famille) | | 张老师 « le professeur Zhang » : le nom d'abord, le titre après.
 wang-nom | 王 | wang2 | Wang (nom de famille) ; roi | | Wáng, 2ᵉ ton.
 li-nom | 李 | li3 | Li (nom de famille) ; prune | syllabe li3 |
-shei | 谁 | shei2 | qui | syllabe shei2 | On entend aussi shuí, la lecture littéraire. 他是谁？« Qui est-ce ? »
+shei | 谁 | shei2 | qui | syllabe shei2 | On entend aussi shuí, la lecture littéraire. 他是谁？« Qui est-ce ? », mot à mot « lui · être · qui ? ».
 laoshi | 老师 | lao3 shi1 | professeur, enseignant | | On écrit lǎoshī. 张老师 « professeur Zhang ».
 renshi | 认识 | ren4 shi5 | connaître (quelqu'un) | | Rènshi en Chine continentale. 你认识他吗？— 认识。« Oui » se dit en reprenant le verbe.
 xuesheng | 学生 | xue2 sheng1 | élève, étudiant | | En parlant, souvent xuésheng (la méthode l'écrit ainsi).
