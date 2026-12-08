@@ -29,7 +29,7 @@
       data-dit (facultatif) : formes prononcées (changements de ton) ; les taper ne compte pas comme
       un essai, le retour rappelle que le pinyin écrit le ton du dictionnaire.
       Des syllabes justes sans aucun ton ne comptent pas non plus comme un essai : on demande les tons.
-      Tons tapés en chiffres : sous le champ, « Vous écrivez : shěnme » montre la saisie accentuée,
+      Tons tapés en chiffres : au-dessus du champ, « Vous écrivez : shěnme » montre la saisie accentuée,
       pour voir un chiffre mal tapé avant de valider (demande de l'apprenant, 4 décembre 2026).
 
    Avant le premier essai, l'apprenant déclare sa confiance (sûr, j'hésite, au hasard).
@@ -291,7 +291,9 @@
     exo.insertBefore(ligne, sol || null);
     exo.insertBefore(conf.ligne, ligne);
     const boutonSol = preparerSolution(exo, r);
-    ligne.after(apercu);
+    /* Au-dessus du champ, pas dessous : sur iPhone, le clavier cache ce qui suit le champ
+       pendant la saisie (l'aperçu n'apparaissait qu'après validation, 8 décembre 2026). */
+    ligne.before(apercu);
 
     function verifier() {
       if (r.reussi) return;
