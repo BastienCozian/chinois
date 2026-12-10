@@ -434,7 +434,10 @@
       if (!avait) return; // première installation : la page est déjà à jour
       if (zone.querySelector(".tableau")) location.reload(); else aRecharger = true;
     });
-    navigator.serviceWorker.register("sw.js").catch(() => {});
+    // Sur iPhone, une appli rouverte depuis l'arrière-plan ne recharge pas sa page : on cherche une mise à jour à chaque retour
+    navigator.serviceWorker.register("sw.js").then((reg) => {
+      document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible") reg.update().catch(() => {}); });
+    }).catch(() => {});
   }
 
   // Liens directs : …/chinois/#sons (tableau), …/chinois/#mes-sons
