@@ -647,9 +647,21 @@
       const propose = Hanzi.noteEcriture(fautes, aides, ctx.nouvelle);
       const detail = chars.map((c, i) => `${hz(c)} ${aides[i] === 2 ? "montré" : fautes[i] ? `${fautes[i]} trait${fautes[i] > 1 ? "s" : ""} refusé${fautes[i] > 1 ? "s" : ""}` : "sans faute"}${aides[i] === 1 ? ", avec indice" : ""}`);
       zone.querySelector("#suite").innerHTML = `${htmlMot(ctx.mot, true)}
-        <p class="info centre">${ctx.nouvelle ? "Tracé sur le modèle." : detail.join(" · ")}</p>${htmlNotes(ctx, propose)}`;
+        <p class="info centre">${ctx.nouvelle ? "Tracé sur le modèle." : detail.join(" · ")}</p>
+        <div class="actions"><button id="retracer">✎ Retracer, sans note</button></div>${htmlNotes(ctx, propose)}`;
       brancherSons();
       brancherNotes(ctx, { f: fautes, a: aides, nouv: ctx.nouvelle || undefined });
+      // Retracer avant de noter (consigne du 10 décembre 2026) : entraînement libre, puis retour à cet écran tel quel
+      on("#retracer", () => {
+        const garde = [...zone.childNodes];
+        libre(ctx.mot, 0, () => {
+          lacher();
+          zone.replaceChildren(...garde);
+          clavier({ " ": () => jouer(ctx.mot), note: touchesNotes });
+          window.scrollTo(0, 0);
+        });
+        window.scrollTo(0, 0);
+      });
       jouer(ctx.mot);
       clavier({ " ": () => jouer(ctx.mot), note: touchesNotes });
     }
