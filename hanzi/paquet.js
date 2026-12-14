@@ -259,6 +259,51 @@ const PAQUET = {
     "chunfeng",
     "li-dans"
    ]
+  },
+  {
+   "id": "l8",
+   "titre": "Leçon 8 · Tout en douceur, 2ᵉ strophe (甜蜜蜜)",
+   "mots": [
+    "jian",
+    "guo",
+    "xiaorong",
+    "zheyang",
+    "shuxi",
+    "yishi",
+    "xiangqi"
+   ]
+  },
+  {
+   "id": "l8b",
+   "titre": "Leçon 8 · La peau (皮)",
+   "mots": [
+    "pi",
+    "pimao"
+   ]
+  },
+  {
+   "id": "l8c",
+   "titre": "Leçon 8 · Pays et nationalités",
+   "mots": [
+    "xiansheng",
+    "qu",
+    "na",
+    "ge",
+    "guo-pays",
+    "guojia",
+    "zhongguo",
+    "zhongguoren",
+    "shide",
+    "xiaojie",
+    "meiguo",
+    "yingguo",
+    "faguo",
+    "tamen",
+    "women",
+    "ye-aussi",
+    "mei",
+    "hen"
+   ]
   }
  ],
  "mots": {
@@ -1938,6 +1983,318 @@ const PAQUET = {
    "remarque": "在春风里 « dans la brise du printemps » : 在 + lieu + 里. Le même 里 « endroit » que dans 哪里 et 这里.",
    "liste": "l7",
    "homophone": "=li3"
+  },
+  "jian": {
+   "hz": "见",
+   "py": [
+    "jian4"
+   ],
+   "sens": "voir ; rencontrer",
+   "son": true,
+   "remarque": "在哪里见过你 « où t'ai-je déjà vu ? ». Le 见 de 再见 « au revoir » (« de nouveau · voir »).",
+   "liste": "l8"
+  },
+  "guo": {
+   "hz": "过",
+   "py": [
+    "guo4"
+   ],
+   "sens": "passer ; (après un verbe) l'avoir déjà fait",
+   "son": true,
+   "remarque": "Après un verbe, il perd son ton : 见过 jiànguo « avoir déjà vu », 去过 qùguo « être déjà allé ». Nié avec 没 : 没去过.",
+   "liste": "l8"
+  },
+  "xiaorong": {
+   "hz": "笑容",
+   "py": [
+    "xiao4",
+    "rong2"
+   ],
+   "sens": "sourire (le nom)",
+   "son": true,
+   "remarque": "你的笑容 « ton sourire ». 笑 seul est le verbe « sourire, rire ».",
+   "liste": "l8",
+   "motAMot": "« sourire » + « air du visage » : un sourire."
+  },
+  "zheyang": {
+   "hz": "这样",
+   "py": [
+    "zhe4",
+    "yang4"
+   ],
+   "sens": "ainsi ; si, tellement",
+   "son": true,
+   "remarque": "Devant un adjectif : 这样熟悉 « si familier ». En parlant, souvent zhèyang.",
+   "liste": "l8",
+   "motAMot": "« ce » + « façon » : ainsi."
+  },
+  "shuxi": {
+   "hz": "熟悉",
+   "py": [
+    "shu2",
+    "xi1"
+   ],
+   "sens": "familier, bien connu",
+   "son": true,
+   "remarque": "On entend aussi shóuxī, plus familier. 你的笑容这样熟悉 « ton sourire m'est si familier ».",
+   "liste": "l8",
+   "motAMot": "« bien connu » + « connaître dans le détail » : familier."
+  },
+  "yishi": {
+   "hz": "一时",
+   "py": [
+    "yi1",
+    "shi2"
+   ],
+   "sens": "sur le moment, un instant",
+   "son": true,
+   "remarque": "On écrit yīshí, on dit yìshí (一 devant un 2ᵉ ton).",
+   "liste": "l8",
+   "motAMot": "« un » + « moment » : sur le moment.",
+   "sonSyllabes": true
+  },
+  "xiangqi": {
+   "hz": "想起",
+   "py": [
+    "xiang3",
+    "qi3"
+   ],
+   "sens": "se rappeler, se souvenir de",
+   "son": true,
+   "remarque": "On écrit xiǎngqǐ, on dit xiángqǐ (deux 3ᵉ tons). 不 au milieu dit qu'on n'y arrive pas : 想不起 xiǎng bu qǐ, comme 对不起.",
+   "liste": "l8",
+   "motAMot": "« penser » + « se lever » : la pensée qui remonte, se rappeler.",
+   "sonSyllabes": true
+  },
+  "pi": {
+   "hz": "皮",
+   "py": [
+    "pi2"
+   ],
+   "sens": "peau ; cuir",
+   "son": true,
+   "remarque": "Clé n° 107, rare comme clé ; bien plus souvent composant de son : 波 bō, 破 pò, 坡 pō, 披 pī, 疲 pí, 被 bèi.",
+   "liste": "l8b"
+  },
+  "pimao": {
+   "hz": "皮毛",
+   "py": [
+    "pi2",
+    "mao2"
+   ],
+   "sens": "fourrure ; (au figuré) connaissance superficielle",
+   "son": true,
+   "remarque": "Ne connaître que « la peau et le poil » d'un sujet : en avoir une connaissance superficielle.",
+   "liste": "l8b",
+   "motAMot": "« peau » + « poil » : la fourrure ; au figuré, ce qu'on ne connaît qu'en surface.",
+   "sonSyllabes": true
+  },
+  "xiansheng": {
+   "hz": "先生",
+   "py": [
+    "xian1",
+    "sheng5"
+   ],
+   "sens": "monsieur",
+   "son": true,
+   "remarque": "先生，您去哪个国家？Le nom d'abord, puis le titre : 王先生 « monsieur Wang ».",
+   "liste": "l8c",
+   "motAMot": "« d'abord » + « naître » : né avant, l'aîné ; d'où « monsieur »."
+  },
+  "qu": {
+   "hz": "去",
+   "py": [
+    "qu4"
+   ],
+   "sens": "aller (quelque part)",
+   "son": true,
+   "remarque": "我去中国 « je vais en Chine » : le lieu suit 去 directement, sans préposition.",
+   "liste": "l8c"
+  },
+  "na": {
+   "hz": "哪",
+   "py": [
+    "na3"
+   ],
+   "sens": "quel (dans une question)",
+   "son": true,
+   "remarque": "Suivi d'un classificateur : 哪个国家 « quel pays ». 哪里 « où ». En parlant, 哪个 se dit souvent něige.",
+   "liste": "l8c"
+  },
+  "ge": {
+   "hz": "个",
+   "py": [
+    "ge4"
+   ],
+   "sens": "(classificateur le plus courant)",
+   "son": true,
+   "remarque": "Souvent au ton neutre, ge : 哪个国家, 两个人.",
+   "liste": "l8c"
+  },
+  "guo-pays": {
+   "hz": "国",
+   "py": [
+    "guo2"
+   ],
+   "sens": "pays",
+   "son": true,
+   "remarque": "Pays + 国 : 中国, 美国, 英国, 法国. Pays + 人 : la nationalité, 中国人.",
+   "liste": "l8c"
+  },
+  "guojia": {
+   "hz": "国家",
+   "py": [
+    "guo2",
+    "jia1"
+   ],
+   "sens": "pays, État",
+   "son": true,
+   "remarque": "您去哪个国家？« Dans quel pays allez-vous ? »",
+   "liste": "l8c",
+   "motAMot": "« pays » + « maison, famille » : le pays, l'État."
+  },
+  "zhongguo": {
+   "hz": "中国",
+   "py": [
+    "zhong1",
+    "guo2"
+   ],
+   "sens": "Chine",
+   "son": true,
+   "remarque": "",
+   "liste": "l8c",
+   "motAMot": "« milieu » + « pays » : le pays du milieu.",
+   "sonSyllabes": true
+  },
+  "zhongguoren": {
+   "hz": "中国人",
+   "py": [
+    "zhong1",
+    "guo2",
+    "ren2"
+   ],
+   "sens": "un Chinois, une Chinoise",
+   "son": true,
+   "remarque": "Pays + 人 : la nationalité. 你是哪国人？— 我是中国人。",
+   "liste": "l8c",
+   "motAMot": "« Chine » + « personne » : un Chinois.",
+   "sonSyllabes": true
+  },
+  "shide": {
+   "hz": "是的",
+   "py": [
+    "shi4",
+    "de5"
+   ],
+   "sens": "oui, c'est ça",
+   "son": true,
+   "remarque": "您是中国人吗？— 是的。On peut aussi répondre 是, en reprenant le verbe.",
+   "liste": "l8c",
+   "motAMot": "« être » + 的 : c'est cela, oui."
+  },
+  "xiaojie": {
+   "hz": "小姐",
+   "py": [
+    "xiao3",
+    "jie3"
+   ],
+   "sens": "mademoiselle",
+   "son": true,
+   "remarque": "On écrit xiǎojiě, on dit xiáojiě (deux 3ᵉ tons). En Chine continentale, le mot a pris aussi un sens péjoratif : pour une inconnue, on dit plutôt 女士 nǚshì « madame ».",
+   "liste": "l8c",
+   "motAMot": "« petite » + « grande sœur » : mademoiselle."
+  },
+  "meiguo": {
+   "hz": "美国",
+   "py": [
+    "mei3",
+    "guo2"
+   ],
+   "sens": "États-Unis",
+   "son": true,
+   "remarque": "美 měi reprend le son de « A-mé-rique ».",
+   "liste": "l8c",
+   "motAMot": "美 měi, le son de « A-mé-rique », et « beau » + « pays »."
+  },
+  "yingguo": {
+   "hz": "英国",
+   "py": [
+    "ying1",
+    "guo2"
+   ],
+   "sens": "Royaume-Uni, Angleterre",
+   "son": true,
+   "remarque": "英 yīng reprend le son d'« English ».",
+   "liste": "l8c",
+   "motAMot": "英 yīng, le son d'« English », et « éminent » + « pays ».",
+   "sonSyllabes": true
+  },
+  "faguo": {
+   "hz": "法国",
+   "py": [
+    "fa3",
+    "guo2"
+   ],
+   "sens": "France",
+   "son": true,
+   "remarque": "我是法国人 « je suis français ».",
+   "liste": "l8c",
+   "motAMot": "法 fǎ, le son de « France », et « loi » + « pays ».",
+   "sonSyllabes": true
+  },
+  "tamen": {
+   "hz": "他们",
+   "py": [
+    "ta1",
+    "men5"
+   ],
+   "sens": "ils, eux",
+   "son": true,
+   "remarque": "们 marque le pluriel des personnes, comme dans 你们.",
+   "liste": "l8c",
+   "motAMot": "« il » + 们, le pluriel des personnes : ils."
+  },
+  "women": {
+   "hz": "我们",
+   "py": [
+    "wo3",
+    "men5"
+   ],
+   "sens": "nous",
+   "son": true,
+   "remarque": "我们都是中国人 « nous sommes tous chinois ».",
+   "liste": "l8c",
+   "motAMot": "« je » + 们, le pluriel des personnes : nous."
+  },
+  "ye-aussi": {
+   "hz": "也",
+   "py": [
+    "ye3"
+   ],
+   "sens": "aussi",
+   "son": true,
+   "remarque": "Toujours devant le verbe : 我也是 « moi aussi (je le suis) ». Jamais en fin de phrase. 我也 : on écrit wǒ yě, on dit wó yě.",
+   "liste": "l8c"
+  },
+  "mei": {
+   "hz": "没",
+   "py": [
+    "mei2"
+   ],
+   "sens": "ne pas (pour ce qui n'a pas eu lieu, et devant 有)",
+   "son": true,
+   "remarque": "没 + verbe + 过 : 我没去过中国 « je ne suis jamais allé en Chine ». 不 pour 是, 想 et ce qu'on ne veut pas faire.",
+   "liste": "l8c"
+  },
+  "hen": {
+   "hz": "很",
+   "py": [
+    "hen3"
+   ],
+   "sens": "très",
+   "son": true,
+   "remarque": "我很想去 « j'ai très envie d'y aller ». 很想 : on écrit hěn xiǎng, on dit hén xiǎng.",
+   "liste": "l8c"
   }
  },
  "caracteres": {
@@ -5993,6 +6350,433 @@ const PAQUET = {
    ],
    "semantique": "",
    "phonetique": ""
+  },
+  "过": {
+   "hex": "8FC7",
+   "indice": {
+    "origine": "Simplification de 過 : 辶 marcher (le sens) + 咼 guō « bouche de travers » (le son). Le simplifié remplace 咼 par 寸.",
+    "astuce": ""
+   },
+   "cle": "辶",
+   "parties": [
+    [
+     "辶",
+     "chuò",
+     "marcher, aller"
+    ],
+    [
+     "寸",
+     "cùn",
+     "main (un trait marque le bras) ; seul : pouce, la mesure"
+    ]
+   ],
+   "semantique": "辶",
+   "phonetique": "咼"
+  },
+  "容": {
+   "hex": "5BB9",
+   "indice": {
+    "origine": "宀 toit, maison (le sens) + 谷 gǔ « vallée » (le son) : contenir ; puis l'air du visage.",
+    "astuce": ""
+   },
+   "cle": "宀",
+   "parties": [
+    [
+     "宀",
+     "gài",
+     "toit"
+    ],
+    [
+     "谷",
+     "gǔ",
+     "vallée"
+    ]
+   ],
+   "semantique": "宀",
+   "phonetique": "",
+   "confusions": [
+    3
+   ]
+  },
+  "样": {
+   "hex": "6837",
+   "indice": {
+    "origine": "Simplification de 樣 : 木 arbre (le sens) + 羕 yàng « long cours d'eau » (le son). Le simplifié garde 羊 yáng « mouton », qui sonne presque pareil.",
+    "astuce": ""
+   },
+   "cle": "木",
+   "parties": [
+    [
+     "木",
+     "mù",
+     "arbre"
+    ],
+    [
+     "羊",
+     "yáng",
+     "mouton"
+    ]
+   ],
+   "semantique": "木",
+   "phonetique": "羊"
+  },
+  "熟": {
+   "hex": "719F",
+   "indice": {
+    "origine": "灬 feu (le sens) + 孰 shú « qui ? » (le son) : cuit au feu ; puis mûr, bien connu.",
+    "astuce": ""
+   },
+   "cle": "灬",
+   "parties": [
+    [
+     "孰",
+     "shú",
+     "qui ? lequel ?"
+    ],
+    [
+     "灬",
+     "huǒ",
+     "feu (火 en bas)"
+    ]
+   ],
+   "semantique": "灬",
+   "phonetique": "孰"
+  },
+  "悉": {
+   "hex": "6089",
+   "indice": {
+    "origine": "釆 « distinguer » (des traces de pattes) + 心 cœur, l'esprit : connaître dans le détail.",
+    "astuce": ""
+   },
+   "cle": "心",
+   "parties": [
+    [
+     "釆",
+     "biàn",
+     "distinguer (des traces de pattes)"
+    ],
+    [
+     "心",
+     "xīn",
+     "cœur"
+    ]
+   ],
+   "semantique": "心",
+   "phonetique": "釆"
+  },
+  "时": {
+   "hex": "65F6",
+   "indice": {
+    "origine": "Écriture ancienne : 日 soleil, le jour (le sens) + 之 zhī « aller » (le son). Le traditionnel 時 a pris 寺 sì « temple » ; le simplifié n'en garde que 寸.",
+    "astuce": ""
+   },
+   "cle": "日",
+   "parties": [
+    [
+     "日",
+     "rì",
+     "soleil, jour"
+    ],
+    [
+     "寸",
+     "cùn",
+     "main (un trait marque le bras) ; seul : pouce, la mesure"
+    ]
+   ],
+   "semantique": "日",
+   "phonetique": "",
+   "confusions": [
+    4
+   ]
+  },
+  "皮": {
+   "hex": "76AE",
+   "indice": {
+    "origine": "Écriture ancienne : une main 又 qui arrache la peau d'un animal.",
+    "astuce": ""
+   },
+   "cle": "皮",
+   "parties": [],
+   "semantique": "",
+   "phonetique": ""
+  },
+  "毛": {
+   "hex": "6BDB",
+   "indice": {
+    "origine": "Écriture ancienne : une plume, ou un poil.",
+    "astuce": ""
+   },
+   "cle": "毛",
+   "parties": [
+    [
+     "乇",
+     "tuō",
+     "confier ; ici, un simple tracé du poil 毛"
+    ],
+    [
+     "一",
+     "yī",
+     "un, un trait"
+    ]
+   ],
+   "semantique": "",
+   "phonetique": ""
+  },
+  "先": {
+   "hex": "5148",
+   "indice": {
+    "origine": "Écriture ancienne : un pied 止 au-dessus d'une personne 儿 : celui qui marche devant, d'où « d'abord ».",
+    "astuce": ""
+   },
+   "cle": "儿",
+   "parties": [],
+   "semantique": "",
+   "phonetique": "",
+   "cleSens": "jambes ; enfant"
+  },
+  "去": {
+   "hex": "53BB",
+   "indice": {
+    "origine": "Écriture ancienne : une personne 大 au-dessus d'une ouverture 口 (dessin discuté) : s'en aller. Le haut est devenu 土, le bas 厶.",
+    "astuce": ""
+   },
+   "cle": "厶",
+   "parties": [
+    [
+     "土",
+     "tǔ",
+     "terre"
+    ],
+    [
+     "厶",
+     "sī",
+     "(forme simple, sans sens ici)"
+    ]
+   ],
+   "semantique": "",
+   "phonetique": "",
+   "confusions": [
+    8
+   ]
+  },
+  "个": {
+   "hex": "4E2A",
+   "indice": {
+    "origine": "Simplification de 個 : 亻 personne (le sens) + 固 gù « solide » (le son). Le simplifié reprend une forme ancienne plus simple.",
+    "astuce": ""
+   },
+   "cle": "丨",
+   "parties": [
+    [
+     "人",
+     "rén",
+     "personne"
+    ],
+    [
+     "丨",
+     "shù",
+     "trait vertical"
+    ]
+   ],
+   "semantique": "",
+   "phonetique": ""
+  },
+  "国": {
+   "hex": "56FD",
+   "indice": {
+    "origine": "Simplification de 國 : 囗 enceinte (le sens) + 或 huò « ou bien » (le son). Le simplifié met 玉 « jade », le trésor, dans l'enceinte.",
+    "astuce": ""
+   },
+   "cle": "囗",
+   "parties": [
+    [
+     "囗",
+     "wéi",
+     "enceinte"
+    ],
+    [
+     "玉",
+     "yù",
+     "jade"
+    ]
+   ],
+   "semantique": "",
+   "phonetique": ""
+  },
+  "家": {
+   "hex": "5BB6",
+   "indice": {
+    "origine": "宀 toit (le sens) + 豕 « cochon », abrégé de 豭 jiā « verrat » (le son).",
+    "astuce": "Le cochon sous le toit : la maison."
+   },
+   "cle": "宀",
+   "parties": [
+    [
+     "宀",
+     "gài",
+     "toit"
+    ],
+    [
+     "豕",
+     "shǐ",
+     "cochon"
+    ]
+   ],
+   "semantique": "宀",
+   "phonetique": "豕",
+   "confusions": [
+    3
+   ]
+  },
+  "中": {
+   "hex": "4E2D",
+   "indice": {
+    "origine": "Écriture ancienne : un mât planté au centre, avec ses banderoles : le milieu.",
+    "astuce": ""
+   },
+   "cle": "丨",
+   "parties": [
+    [
+     "口",
+     "kǒu",
+     "bouche"
+    ],
+    [
+     "丨",
+     "shù",
+     "trait vertical"
+    ]
+   ],
+   "semantique": "",
+   "phonetique": ""
+  },
+  "姐": {
+   "hex": "59D0",
+   "indice": {
+    "origine": "女 femme (le sens) + 且 qiě « de plus » (le son) : la grande sœur.",
+    "astuce": ""
+   },
+   "cle": "女",
+   "parties": [
+    [
+     "女",
+     "nǚ",
+     "femme"
+    ],
+    [
+     "且",
+     "qiě",
+     "de plus ; sur le point de"
+    ]
+   ],
+   "semantique": "女",
+   "phonetique": "且"
+  },
+  "美": {
+   "hex": "7F8E",
+   "indice": {
+    "origine": "Écriture ancienne : une personne 大 parée de plumes ou de cornes sur la tête : beau. Le haut est devenu 羊 « mouton ».",
+    "astuce": ""
+   },
+   "cle": "羊",
+   "parties": [
+    [
+     "羊",
+     "yáng",
+     "mouton"
+    ],
+    [
+     "大",
+     "dà",
+     "grand"
+    ]
+   ],
+   "semantique": "",
+   "phonetique": ""
+  },
+  "英": {
+   "hex": "82F1",
+   "indice": {
+    "origine": "艹 herbe, plante (le sens) + 央 yāng « centre » (le son) : d'abord la fleur, puis « éminent ».",
+    "astuce": ""
+   },
+   "cle": "艹",
+   "parties": [
+    [
+     "艹",
+     "cǎo",
+     "herbe, plante (艸 en haut)"
+    ],
+    [
+     "央",
+     "yāng",
+     "centre"
+    ]
+   ],
+   "semantique": "艹",
+   "phonetique": "央"
+  },
+  "法": {
+   "hex": "6CD5",
+   "indice": {
+    "origine": "Forme ancienne 灋 : 氵 eau + 廌, animal de légende qui frappait le coupable, + 去 (abrégé de 盍 hé « couvercle », le son). Le simplifié garde 氵 et 去.",
+    "astuce": "La loi, égale comme l'eau (l'explication du Shuowen)."
+   },
+   "cle": "氵",
+   "parties": [
+    [
+     "氵",
+     "shuǐ",
+     "eau (水 sur le côté)"
+    ],
+    [
+     "去",
+     "qù",
+     "s'en aller"
+    ]
+   ],
+   "semantique": "",
+   "phonetique": "",
+   "confusions": [
+    5
+   ]
+  },
+  "也": {
+   "hex": "4E5F",
+   "indice": {
+    "origine": "Écriture ancienne d'origine discutée, empruntée pour le son.",
+    "astuce": ""
+   },
+   "cle": "乚",
+   "parties": [],
+   "semantique": "",
+   "phonetique": "",
+   "cleSens": "(trait crochu)"
+  },
+  "很": {
+   "hex": "5F88",
+   "indice": {
+    "origine": "彳 marcher (le sens) + 艮 gèn « obstiné » (le son) : d'abord « désobéir », puis « très ».",
+    "astuce": ""
+   },
+   "cle": "彳",
+   "parties": [
+    [
+     "彳",
+     "chì",
+     "pas, marcher"
+    ],
+    [
+     "艮",
+     "gěn",
+     "dur, coriace ; ici pour le son"
+    ]
+   ],
+   "semantique": "彳",
+   "phonetique": "艮",
+   "confusions": [
+    6
+   ]
   }
  },
  "homophones": {

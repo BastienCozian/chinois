@@ -213,7 +213,50 @@ kai | 开 | kai1 | s'ouvrir, éclore ; ouvrir | | 花儿开在春风里 « une f
 chunfeng | 春风 | chun1 feng1 | brise de printemps | syllabes chun1 feng1 |
 li-dans | 里 | li3 | dans, à l'intérieur de (après un nom) | syllabe li3 | 在春风里 « dans la brise du printemps » : 在 + lieu + 里. Le même 里 « endroit » que dans 哪里 et 这里.
 
+## l8 | Leçon 8 · Tout en douceur, 2ᵉ strophe (甜蜜蜜)
+jian | 见 | jian4 | voir ; rencontrer | | 在哪里见过你 « où t'ai-je déjà vu ? ». Le 见 de 再见 « au revoir » (« de nouveau · voir »).
+guo | 过 | guo4 | passer ; (après un verbe) l'avoir déjà fait | | Après un verbe, il perd son ton : 见过 jiànguo « avoir déjà vu », 去过 qùguo « être déjà allé ». Nié avec 没 : 没去过.
+xiaorong | 笑容 | xiao4 rong2 | sourire (le nom) | | 你的笑容 « ton sourire ». 笑 seul est le verbe « sourire, rire ».
+zheyang | 这样 | zhe4 yang4 | ainsi ; si, tellement | | Devant un adjectif : 这样熟悉 « si familier ». En parlant, souvent zhèyang.
+shuxi | 熟悉 | shu2 xi1 | familier, bien connu | | On entend aussi shóuxī, plus familier. 你的笑容这样熟悉 « ton sourire m'est si familier ».
+yishi | 一时 | yi1 shi2 | sur le moment, un instant | syllabes yi4 shi2 | On écrit yīshí, on dit yìshí (一 devant un 2ᵉ ton).
+xiangqi | 想起 | xiang3 qi3 | se rappeler, se souvenir de | syllabes xiang2 qi3 | On écrit xiǎngqǐ, on dit xiángqǐ (deux 3ᵉ tons). 不 au milieu dit qu'on n'y arrive pas : 想不起 xiǎng bu qǐ, comme 对不起.
+
+## l8b | Leçon 8 · La peau (皮)
+pi | 皮 | pi2 | peau ; cuir | | Clé n° 107, rare comme clé ; bien plus souvent composant de son : 波 bō, 破 pò, 坡 pō, 披 pī, 疲 pí, 被 bèi.
+pimao | 皮毛 | pi2 mao2 | fourrure ; (au figuré) connaissance superficielle | syllabes pi2 mao2 | Ne connaître que « la peau et le poil » d'un sujet : en avoir une connaissance superficielle.
+
+## l8c | Leçon 8 · Pays et nationalités
+xiansheng | 先生 | xian1 sheng5 | monsieur | | 先生，您去哪个国家？Le nom d'abord, puis le titre : 王先生 « monsieur Wang ».
+qu | 去 | qu4 | aller (quelque part) | | 我去中国 « je vais en Chine » : le lieu suit 去 directement, sans préposition.
+na | 哪 | na3 | quel (dans une question) | | Suivi d'un classificateur : 哪个国家 « quel pays ». 哪里 « où ». En parlant, 哪个 se dit souvent něige.
+ge | 个 | ge4 | (classificateur le plus courant) | | Souvent au ton neutre, ge : 哪个国家, 两个人.
+guo-pays | 国 | guo2 | pays | | Pays + 国 : 中国, 美国, 英国, 法国. Pays + 人 : la nationalité, 中国人.
+guojia | 国家 | guo2 jia1 | pays, État | | 您去哪个国家？« Dans quel pays allez-vous ? »
+zhongguo | 中国 | zhong1 guo2 | Chine | syllabes zhong1 guo2 |
+zhongguoren | 中国人 | zhong1 guo2 ren2 | un Chinois, une Chinoise | syllabes zhong1 guo2 ren2 | Pays + 人 : la nationalité. 你是哪国人？— 我是中国人。
+shide | 是的 | shi4 de5 | oui, c'est ça | | 您是中国人吗？— 是的。On peut aussi répondre 是, en reprenant le verbe.
+xiaojie | 小姐 | xiao3 jie3 | mademoiselle | | On écrit xiǎojiě, on dit xiáojiě (deux 3ᵉ tons). En Chine continentale, le mot a pris aussi un sens péjoratif : pour une inconnue, on dit plutôt 女士 nǚshì « madame ».
+meiguo | 美国 | mei3 guo2 | États-Unis | | 美 měi reprend le son de « A-mé-rique ».
+yingguo | 英国 | ying1 guo2 | Royaume-Uni, Angleterre | syllabes ying1 guo2 | 英 yīng reprend le son d'« English ».
+faguo | 法国 | fa3 guo2 | France | syllabes fa3 guo2 | 我是法国人 « je suis français ».
+tamen | 他们 | ta1 men5 | ils, eux | | 们 marque le pluriel des personnes, comme dans 你们.
+women | 我们 | wo3 men5 | nous | | 我们都是中国人 « nous sommes tous chinois ».
+ye-aussi | 也 | ye3 | aussi | | Toujours devant le verbe : 我也是 « moi aussi (je le suis) ». Jamais en fin de phrase. 我也 : on écrit wǒ yě, on dit wó yě.
+mei | 没 | mei2 | ne pas (pour ce qui n'a pas eu lieu, et devant 有) | | 没 + verbe + 过 : 我没去过中国 « je ne suis jamais allé en Chine ». 不 pour 是, 想 et ce qu'on ne veut pas faire.
+hen | 很 | hen3 | très | | 我很想去 « j'ai très envie d'y aller ». 很想 : on écrit hěn xiǎng, on dit hén xiǎng.
+
 ## composants
+且 | de plus ; sur le point de
+乇 | confier ; ici, un simple tracé du poil 毛
+去 | s'en aller
+央 | centre
+孰 | qui ? lequel ?
+灬 | feu (火 en bas)
+羊 | mouton
+谷 | vallée
+豕 | cochon
+釆 | distinguer (des traces de pattes)
 幺 | petit fil (moitié de 糸)
 ⺮ | bambou (竹 en haut)
 丙 | 3ᵉ des dix troncs du calendrier ; ici pour le son
@@ -686,3 +729,41 @@ li-dans | 里 | li3 | dans, à l'intérieur de (après un nom) | syllabe li3 | �
 春风 | « printemps » + « vent » : la brise de printemps. |
 花儿 | « fleur » + 儿 : le r ajouté à huā, la fleur de la langue parlée et des chansons. |
 甜蜜蜜 | 甜 « sucré » + 蜜蜜 « miel, miel » : 蜜蜜 peint la douceur, comme 晶晶 dans 亮晶晶. |
+过 | Simplification de 過 : 辶 marcher (le sens) + 咼 guō « bouche de travers » (le son). Le simplifié remplace 咼 par 寸. |
+见过 | « voir » + 过 « passé par là » : avoir déjà vu. |
+容 | 宀 toit, maison (le sens) + 谷 gǔ « vallée » (le son) : contenir ; puis l'air du visage. |
+笑容 | « sourire » + « air du visage » : un sourire. |
+样 | Simplification de 樣 : 木 arbre (le sens) + 羕 yàng « long cours d'eau » (le son). Le simplifié garde 羊 yáng « mouton », qui sonne presque pareil. |
+这样 | « ce » + « façon » : ainsi. |
+熟 | 灬 feu (le sens) + 孰 shú « qui ? » (le son) : cuit au feu ; puis mûr, bien connu. |
+悉 | 釆 « distinguer » (des traces de pattes) + 心 cœur, l'esprit : connaître dans le détail. |
+熟悉 | « bien connu » + « connaître dans le détail » : familier. |
+时 | Écriture ancienne : 日 soleil, le jour (le sens) + 之 zhī « aller » (le son). Le traditionnel 時 a pris 寺 sì « temple » ; le simplifié n'en garde que 寸. |
+一时 | « un » + « moment » : sur le moment. |
+想起 | « penser » + « se lever » : la pensée qui remonte, se rappeler. |
+皮 | Écriture ancienne : une main 又 qui arrache la peau d'un animal. |
+毛 | Écriture ancienne : une plume, ou un poil. |
+皮毛 | « peau » + « poil » : la fourrure ; au figuré, ce qu'on ne connaît qu'en surface. |
+先 | Écriture ancienne : un pied 止 au-dessus d'une personne 儿 : celui qui marche devant, d'où « d'abord ». |
+先生 | « d'abord » + « naître » : né avant, l'aîné ; d'où « monsieur ». |
+去 | Écriture ancienne : une personne 大 au-dessus d'une ouverture 口 (dessin discuté) : s'en aller. Le haut est devenu 土, le bas 厶. |
+个 | Simplification de 個 : 亻 personne (le sens) + 固 gù « solide » (le son). Le simplifié reprend une forme ancienne plus simple. |
+国 | Simplification de 國 : 囗 enceinte (le sens) + 或 huò « ou bien » (le son). Le simplifié met 玉 « jade », le trésor, dans l'enceinte. |
+家 | 宀 toit (le sens) + 豕 « cochon », abrégé de 豭 jiā « verrat » (le son). | Le cochon sous le toit : la maison.
+国家 | « pays » + « maison, famille » : le pays, l'État. |
+中 | Écriture ancienne : un mât planté au centre, avec ses banderoles : le milieu. |
+中国 | « milieu » + « pays » : le pays du milieu. |
+中国人 | « Chine » + « personne » : un Chinois. |
+是的 | « être » + 的 : c'est cela, oui. |
+姐 | 女 femme (le sens) + 且 qiě « de plus » (le son) : la grande sœur. |
+小姐 | « petite » + « grande sœur » : mademoiselle. |
+美 | Écriture ancienne : une personne 大 parée de plumes ou de cornes sur la tête : beau. Le haut est devenu 羊 « mouton ». |
+美国 | 美 měi, le son de « A-mé-rique », et « beau » + « pays ». |
+英 | 艹 herbe, plante (le sens) + 央 yāng « centre » (le son) : d'abord la fleur, puis « éminent ». |
+英国 | 英 yīng, le son d'« English », et « éminent » + « pays ». |
+法 | Forme ancienne 灋 : 氵 eau + 廌, animal de légende qui frappait le coupable, + 去 (abrégé de 盍 hé « couvercle », le son). Le simplifié garde 氵 et 去. | La loi, égale comme l'eau (l'explication du Shuowen).
+法国 | 法 fǎ, le son de « France », et « loi » + « pays ». |
+他们 | « il » + 们, le pluriel des personnes : ils. |
+我们 | « je » + 们, le pluriel des personnes : nous. |
+也 | Écriture ancienne d'origine discutée, empruntée pour le son. |
+很 | 彳 marcher (le sens) + 艮 gèn « obstiné » (le son) : d'abord « désobéir », puis « très ». |
