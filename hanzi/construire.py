@@ -15,6 +15,8 @@ import hashlib
 import json
 import re
 import sys
+import time
+import urllib.error
 import urllib.parse
 import urllib.request
 from pathlib import Path
@@ -100,8 +102,10 @@ def lire_paquet() -> tuple[list[dict], dict, dict, dict, list, dict]:
             erreurs.append(f"ligne {n} : id « {ident} » invalide ou déjà pris")
         if len(syllabes) != len(hz) or not all(RE_SYLLABE.match(s) for s in syllabes):
             erreurs.append(f"ligne {n} : « {py} » ne donne pas une syllabe à chiffres par caractère de {hz}")
-        if son and son != "aucun" and not re.fullmatch(r"syllabe [a-zv]+[1-4]", son):
-            erreurs.append(f"ligne {n} : son « {son} » : vide, « aucun » ou « syllabe zhi1 »")
+        if son and son != "aucun" and not (re.fullmatch(r"syllabes? [a-zv]+[1-4]( [a-zv]+[1-4])*", son)
+                                           or re.fullmatch(r"commons \S.*\.(ogg|oga|opus|wav|mp3)", son)):
+            erreurs.append(f"ligne {n} : son « {son} » : vide, « aucun », « syllabe zhi1 », "
+                           "« syllabes chong2 qing4 » ou « commons <fichier> »")
         mots[ident] = {"hz": hz, "py": syllabes, "sens": sens, "son": son, "remarque": remarque, "liste": section}
         listes[-1]["mots"].append(ident)
     for m in mots.values():
@@ -207,25 +211,84 @@ def lier_confusions(infos: dict, confusions: list, contient: dict) -> None:
             print(f"Confusion {x['a']} / {x['b']} : aucun caractère du paquet ne la contient, elle ne s'affiche nulle part.")
 
 
+def url_commons(fichier: str) -> str:
+    """Dérivée mp3 d'un fichier son de Wikimedia Commons (Commons en produit une pour chaque ogg, opus ou wav)."""
+    nom = fichier.replace(" ", "_")
+    h = hashlib.md5(nom.encode("utf-8")).hexdigest()
+    q = urllib.parse.quote(nom)
+    return f"https://upload.wikimedia.org/wikipedia/commons/transcoded/{h[0]}/{h[:2]}/{q}/{q}.mp3"
+
+
+def trames_mp3(donnees: bytes) -> bytes:
+    """Les trames audio d'un mp3, sans étiquettes ID3 ni trame d'information Xing/Info. Cette trame donne la durée
+    du fichier : gardée au milieu d'une suite de syllabes, Safari pourrait arrêter la lecture après la première."""
+    if donnees[:3] == b"ID3":
+        taille = (donnees[6] << 21) | (donnees[7] << 14) | (donnees[8] << 7) | donnees[9]
+        donnees = donnees[10 + taille:]
+    if donnees[-128:-125] == b"TAG":
+        donnees = donnees[:-128]
+    debut = next(i for i in range(len(donnees) - 1) if donnees[i] == 0xFF and donnees[i + 1] & 0xE0 == 0xE0)
+    donnees = donnees[debut:]
+    # Longueur de la première trame (MPEG-1 ou 2, couche III)
+    b1, b2 = donnees[1], donnees[2]
+    mpeg1 = (b1 >> 3) & 3 == 3
+    debits = ([0, 32, 40, 48, 56, 64, 80, 96, 112, 128, 160, 192, 224, 256, 320] if mpeg1
+              else [0, 8, 16, 24, 32, 40, 48, 56, 64, 80, 96, 112, 128, 144, 160])
+    frequences = {3: [44100, 48000, 32000], 2: [22050, 24000, 16000], 0: [11025, 12000, 8000]}[(b1 >> 3) & 3]
+    debit, freq, rembourrage = debits[b2 >> 4] * 1000, frequences[(b2 >> 2) & 3], (b2 >> 1) & 1
+    longueur = (144 if mpeg1 else 72) * debit // freq + rembourrage
+    if b"Xing" in donnees[:longueur] or b"Info" in donnees[:longueur]:
+        donnees = donnees[longueur:]
+    return donnees
+
+
 def sons(mots: dict) -> None:
+    """Son de chaque mot dans sons/<id>.mp3. Vide : le mot du HSK lu par Yue Tan ; « syllabe zhi1 » : la syllabe
+    lue par Chen Wang ; « syllabes chong2 qing4 » : ses syllabes lues une à une, à la suite (aux tons prononcés),
+    pour un mot sans enregistrement ; « commons <fichier> » : un enregistrement libre de Wikimedia Commons."""
     for ident, m in mots.items():
-        if m["son"] == "aucun":
+        son, cible = m["son"], SONS / f"{ident}.mp3"
+        if son == "aucun" or cible.exists():
             continue
-        if m["son"]:
-            url = AUDIO.format("syllabs", m["son"].split()[1])
-        else:
-            url = AUDIO.format("hsk", urllib.parse.quote(m["hz"]))
         try:
-            if telecharger(url, SONS / f"{ident}.mp3"):
-                print(f"  son de {m['hz']} téléchargé")
+            if son.startswith("syllabes "):
+                morceaux = []
+                for s in son.split()[1:]:
+                    f = CACHE / "syllabes" / f"{s}.mp3"
+                    telecharger(AUDIO.format("syllabs", s), f)
+                    morceaux.append(trames_mp3(f.read_bytes()))
+                SONS.mkdir(exist_ok=True)
+                cible.write_bytes(b"".join(morceaux))
+            elif son.startswith("commons "):
+                fichier = son.split(" ", 1)[1]
+                SONS.mkdir(exist_ok=True)
+                req = urllib.request.Request(url_commons(fichier), headers={"User-Agent": "chinois-construire/1.0"})
+                for essai in range(5):  # Commons limite le débit : on patiente et on réessaie
+                    try:
+                        time.sleep(3)
+                        with urllib.request.urlopen(req, timeout=60) as r:
+                            cible.write_bytes(r.read())
+                        break
+                    except urllib.error.HTTPError as e:
+                        if e.code != 429 or essai == 4:
+                            raise
+                        time.sleep(20 * (essai + 1))
+            elif son:
+                telecharger(AUDIO.format("syllabs", son.split()[1]), cible)
+            else:
+                telecharger(AUDIO.format("hsk", urllib.parse.quote(m["hz"])), cible)
+            print(f"  son de {m['hz']} téléchargé")
         except Exception as e:
-            sys.exit(f"Son introuvable pour {m['hz']} ({url}) : {e}. Mettre « aucun » ou « syllabe … » dans paquet.txt.")
+            sys.exit(f"Son introuvable pour {m['hz']} ({son or 'mot du HSK'}) : {e}. "
+                     "Mettre « aucun », « syllabe … » ou « syllabes … » dans paquet.txt.")
 
 
 def ecrire(listes: list, mots: dict, infos: dict, indices: dict, groupes: dict, confusions: list) -> None:
     for m in mots.values():
         if len(m["hz"]) > 1:
             m["motAMot"] = indices[m["hz"]]["origine"]
+        if m["son"].startswith("syllabes "):
+            m["sonSyllabes"] = True  # l'appli le dit : syllabes lues une à une, pas le mot dit d'une traite
         m["son"] = m["son"] != "aucun"
     paquet = {"listes": listes, "mots": mots, "caracteres": infos, "homophones": groupes, "confusions": confusions}
     (ICI / "paquet.js").write_text("// Généré par construire.py à partir de paquet.txt : ne pas modifier à la main.\n"

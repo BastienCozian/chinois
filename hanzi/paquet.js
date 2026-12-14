@@ -476,9 +476,10 @@ const PAQUET = {
     "de5"
    ],
    "sens": "(relie le verbe à sa manière)",
-   "son": false,
+   "son": true,
    "remarque": "跑得快 « courir vite ». Lu dé, c'est un autre mot : « obtenir ».",
-   "liste": "l2"
+   "liste": "l2",
+   "homophone": "=de5"
   },
   "kuai": {
    "hz": "快",
@@ -669,7 +670,7 @@ const PAQUET = {
     "du1"
    ],
    "sens": "Chengdu (Sichuan)",
-   "son": false,
+   "son": true,
    "remarque": "都 se lit ici dū, « capitale » ; d'habitude dōu, « tous ».",
    "liste": "l3c",
    "motAMot": "« devenir » + « capitale ». Origine du nom incertaine. Légende, rapportée par une géographie du Xᵉ siècle et rejetée par les historiens : selon le roi Tai des Zhou, un lieu met un an à devenir un bourg, deux une ville, trois une métropole."
@@ -681,7 +682,7 @@ const PAQUET = {
     "an1"
    ],
    "sens": "Xi'an (Shaanxi)",
-   "son": false,
+   "son": true,
    "remarque": "L'apostrophe de Xī'ān sépare deux syllabes : xian seul serait une syllabe.",
    "liste": "l3c",
    "motAMot": "« ouest » + « paix » : « paix de l'Ouest »."
@@ -693,10 +694,11 @@ const PAQUET = {
     "qing4"
    ],
    "sens": "Chongqing (municipalité)",
-   "son": false,
+   "son": true,
    "remarque": "重 se lit ici chóng, « de nouveau, double » ; d'habitude zhòng, « lourd ».",
    "liste": "l3c",
-   "motAMot": "« double » + « fête » : « double fête »."
+   "motAMot": "« double » + « fête » : « double fête ».",
+   "sonSyllabes": true
   },
   "hangzhou": {
    "hz": "杭州",
@@ -705,7 +707,7 @@ const PAQUET = {
     "zhou1"
    ],
    "sens": "Hangzhou (Zhejiang)",
-   "son": false,
+   "son": true,
    "remarque": "",
    "liste": "l3c",
    "motAMot": "« Hang » + « préfecture » : la préfecture de Hang."
@@ -717,10 +719,11 @@ const PAQUET = {
     "zhou1"
    ],
    "sens": "Suzhou (Jiangsu)",
-   "son": false,
+   "son": true,
    "remarque": "",
    "liste": "l3c",
-   "motAMot": "« Su » (du mont Gusu 姑苏) + « préfecture »."
+   "motAMot": "« Su » (du mont Gusu 姑苏) + « préfecture ».",
+   "sonSyllabes": true
   },
   "shan": {
    "hz": "闪",
@@ -740,10 +743,11 @@ const PAQUET = {
     "jing1"
    ],
    "sens": "étincelant",
-   "son": false,
+   "son": true,
    "remarque": "一闪一闪亮晶晶 « scintille, scintille, étincelante ». 晶晶 ne répète pas 亮 : il ajoute une image, et garde son ton (≠ 星星, 谢谢).",
    "liste": "l4",
-   "motAMot": "« brillant » + « scintillant », redoublé."
+   "motAMot": "« brillant » + « scintillant », redoublé.",
+   "sonSyllabes": true
   },
   "mantian": {
    "hz": "满天",
@@ -752,10 +756,11 @@ const PAQUET = {
     "tian1"
    ],
    "sens": "tout le ciel",
-   "son": false,
+   "son": true,
    "remarque": "",
    "liste": "l4",
-   "motAMot": "« plein » + « ciel » : le ciel entier."
+   "motAMot": "« plein » + « ciel » : le ciel entier.",
+   "sonSyllabes": true
   },
   "dou": {
    "hz": "都",
@@ -1045,7 +1050,7 @@ const PAQUET = {
     "qi5"
    ],
    "sens": "de rien",
-   "son": false,
+   "son": true,
    "remarque": "On écrit bù kèqi, on dit bú kèqi (不 devant un 4ᵉ ton). Le manuel écrit directement bú.",
    "liste": "l4d",
    "motAMot": "« ne pas » + « faire des façons » : de rien."
@@ -1093,7 +1098,7 @@ const PAQUET = {
     "ba5"
    ],
    "sens": "(adoucit la phrase)",
-   "son": false,
+   "son": true,
    "remarque": "好吧！« D'accord ! »",
    "liste": "l4d"
   },
@@ -1104,10 +1109,11 @@ const PAQUET = {
     "men2"
    ],
    "sens": "Xiamen (Fujian)",
-   "son": false,
+   "son": true,
    "remarque": "厦 se lit xià dans 厦门 ; ailleurs shà, « grand bâtiment ».",
    "liste": "l3e",
-   "motAMot": "« grand bâtiment » + « porte ». D'abord écrit 下门, « porte d'en bas »."
+   "motAMot": "« grand bâtiment » + « porte ». D'abord écrit 下门, « porte d'en bas ».",
+   "sonSyllabes": true
   },
   "qingdao": {
    "hz": "青岛",
@@ -1116,7 +1122,7 @@ const PAQUET = {
     "dao3"
    ],
    "sens": "Qingdao (Shandong)",
-   "son": false,
+   "son": true,
    "remarque": "",
    "liste": "l3e",
    "motAMot": "« vert » + « île » : « l'île verte »."
@@ -1128,10 +1134,11 @@ const PAQUET = {
     "ming2"
    ],
    "sens": "Kunming (Yunnan)",
-   "son": false,
+   "son": true,
    "remarque": "",
    "liste": "l3e",
-   "motAMot": "Le nom d'un peuple ancien, les Kunming : les caractères notent le son."
+   "motAMot": "Le nom d'un peuple ancien, les Kunming : les caractères notent le son.",
+   "sonSyllabes": true
   },
   "dali": {
    "hz": "大理",
@@ -1140,10 +1147,11 @@ const PAQUET = {
     "li3"
    ],
    "sens": "Dali (Yunnan)",
-   "son": false,
+   "son": true,
    "remarque": "",
    "liste": "l3e",
-   "motAMot": "« grand » + « raison, ordre ». Nom d'un ancien royaume."
+   "motAMot": "« grand » + « raison, ordre ». Nom d'un ancien royaume.",
+   "sonSyllabes": true
   },
   "haerbin": {
    "hz": "哈尔滨",
@@ -1153,7 +1161,7 @@ const PAQUET = {
     "bin1"
    ],
    "sens": "Harbin (Heilongjiang)",
-   "son": false,
+   "son": true,
    "remarque": "On écrit Hā'ěrbīn, avec une apostrophe devant ěr.",
    "liste": "l3e",
    "motAMot": "Transcription d'un nom mandchou ou jurchen, au sens discuté : les caractères notent le son."
@@ -1165,7 +1173,7 @@ const PAQUET = {
     "shi2"
    ],
    "sens": "Kashgar (Xinjiang)",
-   "son": false,
+   "son": true,
    "remarque": "什 se lit ici shí ; dans 什么 « quoi », shén.",
    "liste": "l3e",
    "motAMot": "Abrégé de 喀什噶尔, transcription du nom ouïghour Qeshqer : les caractères notent le son."
@@ -1177,10 +1185,11 @@ const PAQUET = {
     "nan2"
    ],
    "sens": "Jinan (Shandong)",
-   "son": false,
+   "son": true,
    "remarque": "济 se lit ici jǐ, la rivière Ji ; d'habitude jì, « traverser, aider » (经济 jīngjì, « économie »).",
    "liste": "l3e",
-   "motAMot": "« la Ji » + « sud » : « au sud de la Ji », une rivière disparue en 1852 dans le lit du fleuve Jaune."
+   "motAMot": "« la Ji » + « sud » : « au sud de la Ji », une rivière disparue en 1852 dans le lit du fleuve Jaune.",
+   "sonSyllabes": true
   },
   "sichuan": {
    "hz": "四川",
@@ -1189,7 +1198,7 @@ const PAQUET = {
     "chuan1"
    ],
    "sens": "Sichuan (province)",
-   "son": false,
+   "son": true,
    "remarque": "Plaque 川, cuisine 川菜.",
    "liste": "l3d",
    "motAMot": "« quatre » + « rivière », mais le nom abrège « les quatre circuits » des Song."
@@ -1201,7 +1210,7 @@ const PAQUET = {
     "xi1"
    ],
    "sens": "Shaanxi (province)",
-   "son": false,
+   "son": true,
    "remarque": "Shǎnxī, 3ᵉ ton ; à ne pas confondre avec 山西 Shānxī, 1ᵉʳ ton. D'où l'orthographe Shaanxi.",
    "liste": "l3d",
    "motAMot": "« (le col de) Shan » + « ouest » : à l'ouest du col de Shan."
@@ -1213,7 +1222,7 @@ const PAQUET = {
     "jiang1"
    ],
    "sens": "Zhejiang (province)",
-   "son": false,
+   "son": true,
    "remarque": "Plaque 浙, cuisine 浙菜. Hangzhou en est la capitale.",
    "liste": "l3d",
    "motAMot": "« la Zhe » + « fleuve » : l'ancien nom du fleuve de Hangzhou."
@@ -1225,7 +1234,7 @@ const PAQUET = {
     "su1"
    ],
    "sens": "Jiangsu (province)",
-   "son": false,
+   "son": true,
    "remarque": "Plaque 苏.",
    "liste": "l3d",
    "motAMot": "江(宁), Nankin + 苏(州), Suzhou : deux villes collées."
@@ -1237,7 +1246,7 @@ const PAQUET = {
     "jian4"
    ],
    "sens": "Fujian (province)",
-   "son": false,
+   "son": true,
    "remarque": "Plaque 闽, pas 福.",
    "liste": "l3d",
    "motAMot": "福(州) + 建(州) : deux villes collées."
@@ -1249,7 +1258,7 @@ const PAQUET = {
     "dong1"
    ],
    "sens": "Shandong (province)",
-   "son": false,
+   "son": true,
    "remarque": "Plaque 鲁, pas 山.",
    "liste": "l3d",
    "motAMot": "« montagne » + « est » : à l'est des monts Taihang."
@@ -1261,7 +1270,7 @@ const PAQUET = {
     "nan2"
    ],
    "sens": "Yunnan (province)",
-   "son": false,
+   "son": true,
    "remarque": "Plaque 云.",
    "liste": "l3d",
    "motAMot": "« nuage » + « sud » : « au sud des nuages », lecture courante mais débattue."
@@ -1274,7 +1283,7 @@ const PAQUET = {
     "jiang1"
    ],
    "sens": "Heilongjiang (province)",
-   "son": false,
+   "son": true,
    "remarque": "Plaque 黑.",
    "liste": "l3d",
    "motAMot": "« noir » + « dragon » + « fleuve » : le fleuve Amour."
@@ -1286,10 +1295,11 @@ const PAQUET = {
     "jiang1"
    ],
    "sens": "Xinjiang (région autonome)",
-   "son": false,
+   "son": true,
    "remarque": "Plaque 新.",
    "liste": "l3d",
-   "motAMot": "« nouveau » + « frontière » : nom donné par les Qing."
+   "motAMot": "« nouveau » + « frontière » : nom donné par les Qing.",
+   "sonSyllabes": true
   },
   "beijing": {
    "hz": "北京",
@@ -1298,7 +1308,7 @@ const PAQUET = {
     "jing1"
    ],
    "sens": "Pékin (municipalité)",
-   "son": false,
+   "son": true,
    "remarque": "Une municipalité, comme Shanghai, Tianjin et Chongqing : elle ne dépend d'aucune province. Plaque 京.",
    "liste": "l3d",
    "motAMot": "« nord » + « capitale » : la capitale du nord."
@@ -1310,7 +1320,7 @@ const PAQUET = {
     "hai3"
    ],
    "sens": "Shanghai (municipalité)",
-   "son": false,
+   "son": true,
    "remarque": "Une municipalité, comme Pékin. Plaque 沪, l'ancien nom d'une rivière de la ville.",
    "liste": "l3d",
    "motAMot": "« sur » + « mer ». Le sens exact du nom est discuté."
@@ -1413,10 +1423,11 @@ const PAQUET = {
     "bai3"
    ],
    "sens": "cent (100)",
-   "son": false,
+   "son": true,
    "remarque": "On écrit yībǎi, on dit yìbǎi (一 devant un 3ᵉ ton).",
    "liste": "l5",
-   "motAMot": "« un » + « cent »."
+   "motAMot": "« un » + « cent ».",
+   "sonSyllabes": true
   },
   "shi-corps": {
    "hz": "尸",
@@ -1424,7 +1435,7 @@ const PAQUET = {
     "shi1"
    ],
    "sens": "cadavre ; (clé) le corps",
-   "son": false,
+   "son": true,
    "remarque": "Clé n° 44, en enveloppe en haut et à gauche (尾, 尿, 居).",
    "liste": "l5b"
   },
@@ -1434,7 +1445,7 @@ const PAQUET = {
     "ne4"
    ],
    "sens": "(clé) la maladie",
-   "son": false,
+   "son": true,
    "remarque": "Clé n° 104, toujours en enveloppe en haut et à gauche (病, 疼, 痛). Ne s'emploie plus seul.",
    "liste": "l5b"
   },
@@ -1499,10 +1510,11 @@ const PAQUET = {
     "bao3"
    ],
    "sens": "les quatre trésors du lettré",
-   "son": false,
+   "son": true,
    "remarque": "Pinceau, encre, papier, pierre à encre : 笔、墨、纸、砚.",
    "liste": "l5c",
-   "motAMot": "« cabinet d'étude » + « quatre » + « trésors »."
+   "motAMot": "« cabinet d'étude » + « quatre » + « trésors ».",
+   "sonSyllabes": true
   },
   "bi": {
    "hz": "笔",
@@ -1540,7 +1552,7 @@ const PAQUET = {
     "yan4"
    ],
    "sens": "pierre à encre",
-   "son": false,
+   "son": true,
    "remarque": "",
    "liste": "l5c"
   },
@@ -1580,7 +1592,7 @@ const PAQUET = {
     "mi4"
    ],
    "sens": "(clé) la soie",
-   "son": false,
+   "son": true,
    "remarque": "Clé n° 120. À gauche : 纟 en simplifié (纸, 红, 绿) ; en bas, entière (系). Le mot courant pour « soie » est un autre caractère.",
    "liste": "l5d"
   },
@@ -1621,9 +1633,10 @@ const PAQUET = {
     "de5"
    ],
    "sens": "(relie le possesseur à ce qu'il possède)",
-   "son": false,
+   "son": true,
    "remarque": "我的朋友 « mon ami ». Avec un proche, on peut l'omettre : 我朋友. Même son que 得 de 跑得快, mais un autre mot.",
-   "liste": "l6"
+   "liste": "l6",
+   "homophone": "=de5"
   },
   "pengyou": {
    "hz": "朋友",
@@ -1719,10 +1732,11 @@ const PAQUET = {
     "xing4"
    ],
    "sens": "Quel est votre nom de famille ? (poli)",
-   "son": false,
+   "son": true,
    "remarque": "Une formule, à apprendre d'un bloc : c'est ainsi qu'on l'emploie. 您贵姓？— 我姓张。Jamais 贵 dans la réponse : on n'honore pas son propre nom.",
    "liste": "l6c",
-   "motAMot": "« vous » (de respect) + « honorable » + « nom de famille » : votre honorable nom ?"
+   "motAMot": "« vous » (de respect) + « honorable » + « nom de famille » : votre honorable nom ?",
+   "sonSyllabes": true
   },
   "jiao": {
    "hz": "叫",
@@ -1863,10 +1877,11 @@ const PAQUET = {
     "mi4"
    ],
    "sens": "tout en douceur, si doux",
-   "son": false,
+   "son": true,
    "remarque": "你笑得甜蜜蜜 « tu souris avec tant de douceur ». ABB, comme 亮晶晶 : 蜜蜜 garde son ton, tiánmìmì. 甜蜜 tiánmì « doux, tendre » est le mot de base.",
    "liste": "l7",
-   "motAMot": "甜 « sucré » + 蜜蜜 « miel, miel » : 蜜蜜 peint la douceur, comme 晶晶 dans 亮晶晶."
+   "motAMot": "甜 « sucré » + 蜜蜜 « miel, miel » : 蜜蜜 peint la douceur, comme 晶晶 dans 亮晶晶.",
+   "sonSyllabes": true
   },
   "xiao-sourire": {
    "hz": "笑",
@@ -1907,10 +1922,11 @@ const PAQUET = {
     "feng1"
    ],
    "sens": "brise de printemps",
-   "son": false,
+   "son": true,
    "remarque": "",
    "liste": "l7",
-   "motAMot": "« printemps » + « vent » : la brise de printemps."
+   "motAMot": "« printemps » + « vent » : la brise de printemps.",
+   "sonSyllabes": true
   },
   "li-dans": {
    "hz": "里",
@@ -5980,6 +5996,13 @@ const PAQUET = {
   }
  },
  "homophones": {
+  "=de5": {
+   "mots": [
+    "de",
+    "de-possessif"
+   ],
+   "son": "de"
+  },
   "=mu4": {
    "mots": [
     "mu",

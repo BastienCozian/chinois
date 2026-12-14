@@ -140,6 +140,7 @@
   function htmlMot(id, avecCompo) {
     const m = P.mots[id];
     let h = `<div class="mot">${hz(m.hz, "grand")}<p class="py" lang="zh-Latn-pinyin">${py(m)} ${bSon(id)}</p>
+      ${m.sonSyllabes ? `<p class="info centre">Son : les syllabes lues une à une, faute d'enregistrement du mot entier.</p>` : ""}
       <p class="sens">${m.sens}</p>${m.motAMot ? `<p class="indice"><b>Mot à mot</b> ${hzTexte(m.motAMot)}</p>` : ""}${m.remarque ? `<p class="remarque">${m.remarque}</p>` : ""}${htmlCarte(id)}</div>`;
     if (avecCompo) h += `<details class="compos" open><summary>Pour retenir</summary>${[...new Set(m.hz)].map(htmlComposants).join("")}</details>`;
     return h;
@@ -418,11 +419,13 @@
     clavier({ " ": () => w && w.animateCharacter(), r: () => voix && voix.rec() });
   }
 
-  // Écriture libre, sans note : avec ou sans modèle, autant de fois qu'on veut
+  // Écriture libre, sans note : avec ou sans modèle, autant de fois qu'on veut.
+  // Depuis une carte (retour donné), on part sans modèle (consigne du 10 décembre 2026) et on garde le micro de la
+  // carte, qu'on retrouve au retour ; depuis la fiche, avec modèle.
   function libre(id, k, retour) {
-    lacher();
+    if (retour) Voix.couper(); else lacher();
     const m = P.mots[id], chars = [...m.hz];
-    let modele = true, w = null;
+    let modele = !retour, w = null;
     zone.innerHTML = `<div class="haut"><button class="lien" id="quitter">${retour ? "← Ma réponse" : "← Fiche"}</button><span class="compteur">entraînement libre</span></div>
       <section class="carte"><p class="py centre" lang="zh-Latn-pinyin">${py(m)} ${bSon(id)}</p><p class="sens centre">${m.sens}</p>
       ${chars.length > 1 ? `<div class="onglets">${chars.map((c, i) => `<button data-k="${i}">${hz(c)}</button>`).join("")}</div>` : ""}
@@ -510,7 +513,7 @@
       };
     });
     on("#essai", () => lancer(Object.assign({}, ctx, { nouvelle: false, essai: i })));
-    on("#retracer", () => libre(ctx.mot, 0, () => revue(i)));
+    on("#retracer", () => libre(ctx.mot, 0, () => { lacher(); revue(i); }));
     const av = () => { if (i > 0) revue(i - 1); };
     const ap = () => {
       if (i + 1 < n) return revue(i + 1);
@@ -648,26 +651,39 @@
       const detail = chars.map((c, i) => `${hz(c)} ${aides[i] === 2 ? "montré" : fautes[i] ? `${fautes[i]} trait${fautes[i] > 1 ? "s" : ""} refusé${fautes[i] > 1 ? "s" : ""}` : "sans faute"}${aides[i] === 1 ? ", avec indice" : ""}`);
       zone.querySelector("#suite").innerHTML = `${htmlMot(ctx.mot, true)}
         <p class="info centre">${ctx.nouvelle ? "Tracé sur le modèle." : detail.join(" · ")}</p>
-        <div class="actions"><button id="retracer">✎ Retracer, sans note</button></div>${htmlNotes(ctx, propose)}`;
+        ${htmlTracer(ctx, "Retracer")}${htmlNotes(ctx, propose)}`;
       brancherSons();
       brancherNotes(ctx, { f: fautes, a: aides, nouv: ctx.nouvelle || undefined });
-      // Retracer avant de noter (consigne du 10 décembre 2026) : entraînement libre, puis retour à cet écran tel quel
-      on("#retracer", () => {
-        const garde = [...zone.childNodes];
-        libre(ctx.mot, 0, () => {
-          lacher();
-          zone.replaceChildren(...garde);
-          clavier({ " ": () => jouer(ctx.mot), note: touchesNotes });
-          window.scrollTo(0, 0);
-        });
-        window.scrollTo(0, 0);
-      });
       jouer(ctx.mot);
       clavier({ " ": () => jouer(ctx.mot), note: touchesNotes });
+      brancherTracer();
     }
 
     caractere();
     clavier({ " ": () => jouer(ctx.mot) });
+  }
+
+  // Tracer le mot avant de noter, depuis toute carte (consignes du 10 et du 14 décembre 2026) : entraînement libre,
+  // sans note ni modèle au départ, puis retour à l'écran tel quel (nœuds gardés, pas de re-rendu, mêmes touches).
+  // Écoute d'homophones : un bouton par mot.
+  function htmlTracer(ctx, verbe) {
+    const ids = ctx.mots || [ctx.mot];
+    return `<div class="actions">${ids.map((id) =>
+      `<button data-tracer="${id}">✎ ${verbe || "Tracer"}${ids.length > 1 ? " " + hz(P.mots[id].hz) : ""}, sans note</button>`).join("")}</div>`;
+  }
+  function brancherTracer() {
+    zone.querySelectorAll("[data-tracer]").forEach((b) => {
+      b.onclick = () => {
+        const garde = [...zone.childNodes], touches = toucheActive;
+        libre(b.dataset.tracer, 0, () => {
+          Voix.couper();
+          zone.replaceChildren(...garde);
+          clavier(touches);
+          window.scrollTo(0, 0);
+        });
+        window.scrollTo(0, 0);
+      };
+    });
   }
 
   // Cartes à réponse cachée (sens, écoute) : « Voir la réponse », puis le mot entier et la note
@@ -682,13 +698,14 @@
       go.remove();
       const q = zone.querySelector(".question");
       if (q) q.remove();
-      zone.querySelector("#suite").innerHTML = htmlReponse(ctx) + htmlNotes(ctx);
+      zone.querySelector("#suite").innerHTML = htmlReponse(ctx) + htmlTracer(ctx) + htmlNotes(ctx);
       const memo = zone.querySelector(".memo");
       if (memo) memo.remove();
       brancherSons();
       brancherNotes(ctx, extra);
       jouer(ctx.mot);
       clavier({ " ": () => jouer(ctx.mot), note: touchesNotes });
+      brancherTracer();
     };
     go.onclick = voir;
     return voir;
@@ -762,7 +779,7 @@
       zone.querySelector(".question").remove();
       zone.querySelector("#bascule").remove();
       const notes = (propose) => `<p class="info">${ok && !silence ? "Tons justes. Et la prononciation, comparée au modèle ?" : "Notez-vous :"}</p>${htmlNotes(ctx, propose)}`;
-      zone.querySelector("#suite").innerHTML = htmlMot(ctx.mot, true) + (ok
+      zone.querySelector("#suite").innerHTML = htmlMot(ctx.mot, true) + htmlTracer(ctx) + (ok
         ? notes()
         : `<p class="ko">Ton faux : ${m.py.map((s, i) => justes[i] ? null : `${hz(chars[i])} ${SRS.marque(s)}, ${Hanzi.TONS[Hanzi.ton(s)]}`).filter(Boolean).join(" ; ")}.</p>
           ${ctx.essai !== undefined ? htmlNotes(ctx) : `<button class="note n1 plein" id="revoir">À revoir<small>${SRS.delai(E.cartes[ctx.id], 1, Date.now())}</small></button>
@@ -778,6 +795,7 @@
       });
       if (voix) voix.reveler(); else jouer(ctx.mot);
       clavier({ " ": () => jouer(ctx.mot), note: ok ? touchesNotes : (n) => { if (n === 1) noter(ctx, 1, extra); } });
+      brancherTracer();
     }
 
     // Clavier : 1 à 5 donnent le ton de la première syllabe sans choix
