@@ -1,6 +1,6 @@
 // Généré par construire.py : ne pas modifier à la main.
 // Cache hors ligne : la page marche sans réseau une fois ouverte.
-const VERSION = "pinyin-9d40d5c0a7";
+const VERSION = "pinyin-c5baebef5c";
 const FICHIERS = [
  "./",
  "index.html",

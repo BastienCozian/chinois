@@ -8,12 +8,14 @@ Usage :
      les sons (sons/, audio-cmn), la bibliothèque Hanzi Writer et le dictionnaire de Make Me a Hanzi (.cache/) ;
   3. tire du dictionnaire la clé et les composants de chaque caractère, et signale les composants
      sans sens français dans la section « composants » de paquet.txt ;
-  4. écrit paquet.js et sw.js (cache hors ligne, version recalculée).
+  4. met les sons nouveaux au volume des autres (../outils/volume/egaliser_volume.py : Edge et Node) ;
+  5. écrit paquet.js et sw.js (cache hors ligne, version recalculée).
 """
 
 import hashlib
 import json
 import re
+import subprocess
 import sys
 import time
 import urllib.error
@@ -242,10 +244,12 @@ def trames_mp3(donnees: bytes) -> bytes:
     return donnees
 
 
-def sons(mots: dict) -> None:
+def sons(mots: dict) -> list[Path]:
     """Son de chaque mot dans sons/<id>.mp3. Vide : le mot du HSK lu par Yue Tan ; « syllabe zhi1 » : la syllabe
     lue par Chen Wang ; « syllabes chong2 qing4 » : ses syllabes lues une à une, à la suite (aux tons prononcés),
-    pour un mot sans enregistrement ; « commons <fichier> » : un enregistrement libre de Wikimedia Commons."""
+    pour un mot sans enregistrement ; « commons <fichier> » : un enregistrement libre de Wikimedia Commons.
+    Renvoie les sons nouveaux, à égaliser."""
+    nouveaux = []
     for ident, m in mots.items():
         son, cible = m["son"], SONS / f"{ident}.mp3"
         if son == "aucun" or cible.exists():
@@ -278,9 +282,23 @@ def sons(mots: dict) -> None:
             else:
                 telecharger(AUDIO.format("hsk", urllib.parse.quote(m["hz"])), cible)
             print(f"  son de {m['hz']} téléchargé")
+            nouveaux.append(cible)
         except Exception as e:
             sys.exit(f"Son introuvable pour {m['hz']} ({son or 'mot du HSK'}) : {e}. "
                      "Mettre « aucun », « syllabe … » ou « syllabes … » dans paquet.txt.")
+    return nouveaux
+
+
+def egaliser(fichiers: list[Path]) -> None:
+    """Met les sons nouveaux au volume des autres (consigne du 16 décembre 2026 : les enregistrements de Commons
+    étaient 11 dB plus faibles que les mots du HSK). Avant le calcul de la version du cache hors ligne."""
+    if not fichiers:
+        return
+    outil = ICI.parent / "outils" / "volume" / "egaliser_volume.py"
+    r = subprocess.run([sys.executable, "-X", "utf8", str(outil), *map(str, fichiers)])
+    if r.returncode:
+        print("Attention : volume des nouveaux sons non égalisé. Relancer outils/volume/egaliser_volume.py "
+              "sur ces fichiers, puis ce script.")
 
 
 def ecrire(listes: list, mots: dict, infos: dict, indices: dict, groupes: dict, confusions: list) -> None:
@@ -318,7 +336,7 @@ def main() -> None:
     telecharger(LICENCE_DONNEES, ICI / "ARPHICPL.TXT")
     infos = caracteres(mots, composants, indices)
     lier_confusions(infos, confusions, contient)
-    sons(mots)
+    egaliser(sons(mots))
     groupes = homophones(mots)
     ecrire(listes, mots, infos, indices, groupes, confusions)
     # Écoute : une carte par mot qui a un son, sauf les homophones, qui partagent une carte par groupe

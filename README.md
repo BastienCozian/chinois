@@ -53,6 +53,16 @@ Les mots du cours, page : <https://bastiencozian.github.io/chinois/hanzi/>. Quat
 - Le paquet se modifie dans `hanzi/paquet.txt`, puis `python -X utf8 construire.py` dans `hanzi/` (tracés, sons, composants, cache hors ligne).
 - Même répétition espacée que la page Pinyin (`srs.js`), mêmes profils (`profil.js`), même micro et même courbe de ton (`voix.js`, `ton.js`), même manifeste et mêmes icônes : après une modification de l'un de ces fichiers ou de `style.css`, relancer les **deux** constructions, pour que chaque page renouvelle son cache.
 - Chaque page n'efface et ne lit que ses propres caches (`pinyin-…`, `hanzi-…`).
+- « Passer ⏭ » : le bandeau « Carte passée… Annuler » se place sous l'en-tête, pas au-dessus. Au-dessus, il faisait descendre « Passer » et mettait « Annuler » sous le doigt, si bien qu'on ne pouvait pas passer deux cartes de suite (corrigé le 16 décembre 2026, testé en headless : cinq touchers au même point, cinq cartes passées).
+
+## Volume des sons (`outils/volume/`)
+
+Tous les sons sont au même volume, à ±1,5 dB près : avant, les enregistrements de Wikimedia Commons étaient 11 dB plus faibles que les mots du HSK, et 成都 23 dB plus faible que 包. L'iPhone ignore le réglage de volume d'un lecteur web : ce sont les fichiers eux-mêmes qui sont ajustés.
+
+- `python -X utf8 outils/volume/egaliser_volume.py <dossiers ou fichiers>` mesure chaque mp3 (Edge ou Chrome sans fenêtre sert de décodeur, Node 22+ le pilote), puis change le champ `global_gain` de ses trames, comme MP3Gain : aucun réencodage, aucune perte, par pas de 1,5 dB. `--essai` mesure sans rien changer.
+- Cible : niveau actif de −16 dB (silences exclus), sans jamais monter une crête au-dessus de −0,5 dB. Une dizaine d'enregistrements très « pointus » restent un peu en dessous (山东 à −17,9 dB, quelques syllabes au 3ᵉ ton).
+- Les deux `construire.py` égalisent seuls les sons qu'ils téléchargent, avant de calculer la version du cache hors ligne. Un son ajouté à la main (sons des leçons, par exemple) : lancer l'outil sur ce fichier, puis la construction.
+- Le script est idempotent : un fichier déjà à la cible n'est pas touché.
 
 ## Crédits et licences
 

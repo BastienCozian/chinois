@@ -547,8 +547,12 @@
       SRS.passer(E, ctx.id, Date.now());
       sauver();
       suivante();
-      zone.insertAdjacentHTML("afterbegin", `<p class="bandeau" id="bandeau">Carte passée : elle revient dans ${SRS.REPORT / 60000} min.
-        <button class="lien" id="annuler-passer">Annuler</button></p>`);
+      // Bandeau sous l'en-tête, pas au-dessus : « Passer » ne bouge pas, et le doigt qui passe une deuxième
+      // carte ne tombe pas sur « Annuler » (consigne du 15 décembre 2026 : passer plusieurs cartes d'affilée)
+      const bandeau = `<p class="bandeau" id="bandeau">Carte passée : elle revient dans ${SRS.REPORT / 60000} min.
+        <button class="lien" id="annuler-passer">Annuler</button></p>`;
+      const reste = zone.querySelector(".reste");
+      if (reste) reste.insertAdjacentHTML("afterend", bandeau); else zone.insertAdjacentHTML("afterbegin", bandeau);
       on("#annuler-passer", () => {
         SRS.reprendre(E, ctx.id);
         sauver();

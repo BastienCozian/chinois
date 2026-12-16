@@ -5,7 +5,8 @@ Usage :
 
   1. lit paquet.txt et TABLEAU, et vérifie chaque syllabe contre la liste d'audio-cmn ;
   2. signale un distracteur qui diffère de sa cible par plus d'un trait ;
-  3. télécharge dans audio/ les sons qui manquent (audio-cmn, voix de Chen Wang, CC BY-SA) ;
+  3. télécharge dans audio/ les sons qui manquent (audio-cmn, voix de Chen Wang, CC BY-SA) et les met au volume
+     des autres (outils/volume/egaliser_volume.py : Edge et Node) ;
   4. écrit paquet.js (cartes et tableau des sons) et sw.js (cache hors ligne, version recalculée) ;
   5. dessine les icônes de l'écran d'accueil si elles manquent.
 """
@@ -14,6 +15,7 @@ import hashlib
 import json
 import re
 import struct
+import subprocess
 import sys
 import urllib.request
 import zlib
@@ -254,13 +256,19 @@ def main() -> None:
                 print(f"Attention : {d} diffère de {c} par {n} traits {traits(c)} / {traits(d)}")
 
     AUDIO.mkdir(exist_ok=True)
-    nouveaux = 0
+    telecharges = []
     for s in syllabes:
         f = AUDIO / f"{s}.mp3"
         if not f.exists():
             with urllib.request.urlopen(SON.format(nom_audio_cmn(s, dispo))) as r:
                 f.write_bytes(r.read())
-            nouveaux += 1
+            telecharges.append(f)
+    nouveaux = len(telecharges)
+    # Même volume pour tous les sons (consigne du 16 décembre 2026), avant le calcul de la version du cache
+    if telecharges and subprocess.run([sys.executable, "-X", "utf8", str(ICI / "outils" / "volume" / "egaliser_volume.py"),
+                                       *map(str, telecharges)]).returncode:
+        print("Attention : volume des nouveaux sons non égalisé. Relancer outils/volume/egaliser_volume.py "
+              "sur ces fichiers, puis ce script.")
     for f in AUDIO.glob("*.mp3"):
         if f.stem not in syllabes:
             f.unlink()

@@ -1,6 +1,6 @@
 // Généré par construire.py : ne pas modifier l'en-tête à la main.
 // Cache hors ligne : la page marche sans réseau une fois ouverte.
-const VERSION = "hanzi-38c6d40cea";
+const VERSION = "hanzi-efdcecc8cb";
 const FICHIERS = [
  "./",
  "index.html",

@@ -1,0 +1,44 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Mesure du volume</title>
+<script>
+"use strict";
+// Page ouverte par piloter.js dans Edge sans fenêtre : décode chaque mp3 et mesure son volume.
+// Niveau « actif » : puissance moyenne, après une pondération proche de la pondération K de la norme EBU R128
+// (passe-haut vers 100 Hz, aigus relevés de 4 dB), des fenêtres de 50 ms à moins de 20 dB de la plus forte.
+// Les silences du début et de la fin ne comptent pas : un mot court et un mot long se comparent.
+// Crête : plus grand échantillon, en dB sous la pleine échelle.
+function lire(url) {
+  return new Promise((ok, ko) => {
+    const x = new XMLHttpRequest();
+    x.open("GET", url); x.responseType = "arraybuffer";
+    x.onload = () => ok(x.response); x.onerror = () => ko(new Error("lecture impossible"));
+    x.send();
+  });
+}
+async function mesurer(url) {
+  const buf = await new OfflineAudioContext(1, 48000, 48000).decodeAudioData(await lire(url));
+  const off = new OfflineAudioContext(1, buf.length, buf.sampleRate);
+  const s = off.createBufferSource(); s.buffer = buf;
+  const aigus = off.createBiquadFilter(); aigus.type = "highshelf"; aigus.frequency.value = 1500; aigus.gain.value = 4;
+  const graves = off.createBiquadFilter(); graves.type = "highpass"; graves.frequency.value = 100; graves.Q.value = 0.5;
+  s.connect(aigus); aigus.connect(graves); graves.connect(off.destination); s.start();
+  const y = (await off.startRendering()).getChannelData(0);
+  let crete = 0;
+  for (let c = 0; c < buf.numberOfChannels; c++) {
+    const d = buf.getChannelData(c);
+    for (let i = 0; i < d.length; i++) crete = Math.max(crete, Math.abs(d[i]));
+  }
+  const n = Math.round(0.05 * buf.sampleRate), p = [];
+  for (let i = 0; i + n <= y.length; i += n) { let e = 0; for (let k = i; k < i + n; k++) e += y[k] * y[k]; p.push(e / n); }
+  const max = Math.max(...p), actives = p.filter((e) => e >= max / 100);
+  return { niveau: 10 * Math.log10(actives.reduce((a, b) => a + b, 0) / actives.length), crete: 20 * Math.log10(crete), duree: buf.duration };
+}
+async function mesurerTout(urls) {
+  const r = {};
+  for (const u of urls) {
+    try { r[u] = await mesurer(u); } catch (e) { r[u] = { erreur: e.message }; }
+  }
+  return JSON.stringify(r);
+}
+</script>
